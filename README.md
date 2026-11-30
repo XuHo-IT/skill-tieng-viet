@@ -4,6 +4,11 @@
 
 Tất cả đều miễn phí và giữ nguyên giấy phép gốc (MIT hoặc Apache-2.0). Mỗi thư mục có `LICENSE` (văn bản gốc, giữ nguyên) và `NOTICE.md` (tác giả, nguồn, commit, những gì đã sửa).
 
+## Luôn cập nhật
+
+- [CAP-NHAT.md](CAP-NHAT.md): mỗi ngày tự kiểm bản gốc của từng skill. Bản gốc đổi thì tự mở issue "Dịch lại".
+- [TRENDING.md](TRENDING.md): repo skill / agent đang lên trong tuần, chỉ chủ đề hợp với làm nội dung, video AI, marketing, SEO, bán hàng, affiliate, và chỉ giấy phép mở. Skill hay trong danh sách này sẽ được dịch dần vào đây.
+
 ## Mục lục
 
 | Skill (thư mục) | Tên tiếng Việt | Làm gì | Nguồn | Giấy phép |

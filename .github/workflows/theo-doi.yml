@@ -1,0 +1,51 @@
+name: Theo dõi cập nhật
+
+# Hằng ngày 01:00 UTC (8 giờ sáng VN): kiểm bản gốc của từng skill, làm mới TRENDING.md.
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: theo-doi
+  cancel-in-progress: false
+
+jobs:
+  theo-doi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Kiểm bản gốc và trending
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/theo-doi.mjs
+      - name: Mở issue cho skill có bản gốc đã đổi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e '
+            const list = require("./data/da-doi.json");
+            for (const c of list) console.log(JSON.stringify(c));
+          ' | while read -r line; do
+            skill=$(echo "$line" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).skill))')
+            title="Dịch lại: $skill (bản gốc đã đổi)"
+            if [ -z "$(gh issue list --state open --search "in:title \"$title\"" --json number -q '.[].number')" ]; then
+              body=$(echo "$line" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const c=JSON.parse(s);console.log(`Bản gốc ${c.repo} đã đổi ${c.files.length} file của skill này kể từ commit đã dịch.\n\n- So sánh: https://github.com/${c.repo}/compare/${c.pinned}...${c.head}\n- File đổi:\n${c.files.map(f=>"  - `"+f+"`").join("\n")}\n\nDịch lại phần đổi, cập nhật sourceUrl trong free.json và commit trong NOTICE.md.`)})')
+              gh issue create --title "$title" --body "$body" || true
+            fi
+          done
+      - name: Commit nếu có thay đổi
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add CAP-NHAT.md TRENDING.md data/
+          git diff --cached --quiet || git commit -m "theo dõi: cập nhật $(date -u +%F)"
+          git push
