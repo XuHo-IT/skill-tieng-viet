@@ -1,0 +1,17 @@
+{
+  "slug": "bo-chu-de-mau",
+  "title": "Bộ 10 chủ đề màu và phông chữ cho slide, tài liệu, web",
+  "summary": "Skill cho AI 10 chủ đề dựng sẵn (bảng màu mã hex + cặp phông tiêu đề/thân bài) để làm đẹp đồng bộ slide, báo cáo, tài liệu hay trang HTML, kèm file PDF trình diễn để chọn. Không ưng thì AI tạo chủ đề mới theo mô tả, ví dụ tông Tết đỏ vàng. Đã kiểm các phông đi kèm hiển thị đủ dấu tiếng Việt và có gợi ý phông thay thế an toàn. Dành cho người làm slide, nội dung, marketing. Cài: chép thư mục vào ~/.claude/skills/ hoặc nén ZIP tải lên Claude.ai.",
+  "tags": [
+    "slide",
+    "thiet-ke",
+    "mau-sac",
+    "phong-chu",
+    "tai-lieu",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/theme-factory",
+  "license": "Apache-2.0",
+  "author": "Anthropic, PBC"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "bang-tinh-excel",
+  "title": "Bảng tính Excel: tạo, sửa, làm sạch file có công thức chuẩn",
+  "summary": "Skill giúp AI tạo và sửa file Excel (.xlsx, .xlsm, .csv) đúng chuẩn văn phòng: dùng công thức thay vì số cứng, tự tính lại và kiểm lỗi công thức bằng LibreOffice, giữ nguyên quy ước của file có sẵn, định dạng tiền ₫ và ngày dd/mm/yyyy, quy ước màu cho mô hình tài chính. Dành cho kế toán, chủ shop, dân văn phòng cần lập kế hoạch bán hàng, báo cáo doanh thu, làm sạch dữ liệu. Cài: Claude.ai tải ZIP (đã có sẵn thư viện); Claude Code/Codex cần Python, openpyxl, pandas và LibreOffice.",
+  "tags": [
+    "excel",
+    "bang-tinh",
+    "van-phong",
+    "du-lieu",
+    "ke-toan",
+    "claude-ai",
+    "claude-code"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/xlsx",
+  "license": "Apache-2.0",
+  "author": "Anthropic, PBC"
+}

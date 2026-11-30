@@ -1,0 +1,17 @@
+{
+  "slug": "go-loi-co-he-thong",
+  "title": "Gỡ lỗi có hệ thống: tìm nguyên nhân gốc trước khi sửa",
+  "summary": "Skill buộc AI agent gỡ lỗi theo 4 giai đoạn: điều tra nguyên nhân gốc, so khuôn mẫu, đặt và thử giả thuyết, rồi mới sửa kèm test. Chặn thói quen đoán mò, vá triệu chứng, sửa chồng nhiều lần. Có bảng cờ đỏ và các lý do ngụy biện hay gặp. Hợp với dev indie, người tự làm web bán hàng, tool MMO khi gặp test hỏng, build lỗi, lỗi tích hợp API thanh toán hay webhook. Cài: chép thư mục vào ~/.claude/skills/ (Claude Code) hoặc nén ZIP tải lên Claude.ai; agent tự gọi khi bạn báo lỗi.",
+  "tags": [
+    "debug",
+    "lap-trinh",
+    "claude-code",
+    "codex",
+    "kiem-thu",
+    "dev"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging",
+  "license": "MIT",
+  "author": "Jesse Vincent (obra) và cộng tác viên dự án Superpowers"
+}

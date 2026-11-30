@@ -1,0 +1,17 @@
+{
+  "slug": "viet-copy-ban-hang",
+  "title": "Viết copy bán hàng cho landing page, trang sản phẩm",
+  "summary": "Skill biến AI thành copywriter chuyển đổi: hỏi đủ bối cảnh, chẩn đoán bạn đưa brief trống, bản nháp có giọng riêng hay chỉ cần sửa một câu, rồi viết theo cổng ba câu hỏi (hình dung được, kiểm chứng được, đối thủ không chép được). Không bịa số liệu, đánh dấu chỗ thiếu bằng chứng. Bản Việt có danh sách sáo ngữ AI tiếng Việt cần tránh (nâng tầm, bứt phá…), ví dụ CTA, xưng hô và lưu ý quảng cáo ngành có điều kiện. Dành cho chủ shop, marketer, người làm affiliate. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "copywriting",
+    "marketing",
+    "landing-page",
+    "ban-hang",
+    "viet-lach",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/coreyhaines31/marketingskills/tree/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/copywriting",
+  "license": "MIT",
+  "author": "Corey Haines và cộng tác viên dự án marketingskills"
+}

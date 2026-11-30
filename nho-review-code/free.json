@@ -1,0 +1,17 @@
+{
+  "slug": "nho-review-code",
+  "title": "Nhờ review code độc lập trước khi merge",
+  "summary": "Skill hướng dẫn AI agent gửi phần thay đổi (khoảng commit) cho một agent review độc lập, chỉ đưa đúng ngữ cảnh cần thiết, rồi xử lý góp ý theo mức Nghiêm trọng / Quan trọng / Nhỏ. Kèm mẫu prompt người review (tiếng Anh) dùng ngay. Hợp với dev indie làm một mình cần thêm một cặp mắt, nhóm nhỏ muốn chuẩn hoá review. Cài: chép thư mục vào ~/.claude/skills/; trên Claude.ai không có agent con thì dán mẫu đã điền vào cuộc trò chuyện mới.",
+  "tags": [
+    "review-code",
+    "git",
+    "lap-trinh",
+    "claude-code",
+    "codex",
+    "dev"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review",
+  "license": "MIT",
+  "author": "Jesse Vincent (obra) và cộng tác viên dự án Superpowers"
+}

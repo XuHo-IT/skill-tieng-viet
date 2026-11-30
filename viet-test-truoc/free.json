@@ -1,0 +1,17 @@
+{
+  "slug": "viet-test-truoc",
+  "title": "Viết test trước (TDD) cho mọi tính năng và bản sửa lỗi",
+  "summary": "Skill hướng dẫn AI agent làm theo vòng Đỏ - Xanh - Dọn dẹp: viết một test đang hỏng, tận mắt thấy nó hỏng đúng lý do, viết mã tối thiểu cho qua, chạy cả bộ test rồi mới dọn mã. Có ví dụ TypeScript tốt/xấu, bảng ngụy biện, danh sách kiểm trước khi báo xong và cách xử lý khi bị kẹt. Dành cho dev muốn AI viết mã đáng tin hơn, ít lỗi tái phát. Cài: chép thư mục vào ~/.claude/skills/ hoặc nén ZIP tải lên Claude.ai; dùng được với Codex qua thư mục skills.",
+  "tags": [
+    "tdd",
+    "viet-test",
+    "lap-trinh",
+    "claude-code",
+    "codex",
+    "dev"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development",
+  "license": "MIT",
+  "author": "Jesse Vincent (obra) và cộng tác viên dự án Superpowers"
+}

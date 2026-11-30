@@ -1,0 +1,17 @@
+{
+  "slug": "viet-thong-bao-noi-bo",
+  "title": "Viết thông báo nội bộ: báo cáo tuần 3P, bản tin, FAQ",
+  "summary": "Skill giúp AI viết truyền thông nội bộ theo khuôn gọn: báo cáo tuần dạng 3P (Đã làm / Sắp làm / Vướng mắc) đọc trong 60 giây, bản tin toàn công ty 20–25 dòng, bộ câu hỏi thường gặp của nhân viên, và các thông báo khác. Có hướng dẫn lấy thông tin từ chat nội bộ, email, lịch, Drive và ví dụ bối cảnh Việt (nhóm Zalo, ngày dd/mm, tiền ₫). Dành cho quản lý, trưởng nhóm, HR, admin văn phòng. Cài: chép thư mục vào ~/.claude/skills/ hoặc nén ZIP tải lên Claude.ai.",
+  "tags": [
+    "van-phong",
+    "bao-cao",
+    "noi-bo",
+    "hr",
+    "viet-lach",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/internal-comms",
+  "license": "Apache-2.0",
+  "author": "Anthropic, PBC"
+}

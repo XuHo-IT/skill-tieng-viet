@@ -1,0 +1,17 @@
+{
+  "slug": "kiem-thu-web-app",
+  "title": "Kiểm thử web app trên máy bằng Playwright",
+  "summary": "Skill giúp AI tự mở trình duyệt (Playwright) để kiểm tra web app đang chạy ở localhost: bấm nút, điền form, đặt hàng thử, chụp ảnh màn hình, đọc log console. Có script with_server.py tự bật/tắt máy chủ (kể cả backend + frontend), cây quyết định chọn cách làm và mẫu 'trinh sát rồi hành động'. Dành cho dev muốn AI tự kiểm luồng giao diện thay vì bấm tay. Cài: cần Python, `pip install playwright` và `playwright install chromium`; chép thư mục vào ~/.claude/skills/.",
+  "tags": [
+    "kiem-thu",
+    "playwright",
+    "web",
+    "tu-dong-hoa",
+    "claude-code",
+    "dev"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/webapp-testing",
+  "license": "Apache-2.0",
+  "author": "Anthropic, PBC"
+}

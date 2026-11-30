@@ -1,0 +1,17 @@
+{
+  "slug": "kiem-tra-seo",
+  "title": "Kiểm tra SEO website: kỹ thuật, trên trang, nội dung",
+  "summary": "Skill giúp AI kiểm tra SEO một website theo thứ tự ưu tiên: thu thập và lập chỉ mục, tốc độ và Core Web Vitals, thẻ tiêu đề, heading, ảnh, liên kết nội bộ, chất lượng nội dung E-E-A-T, đa ngôn ngữ và SEO địa phương, rồi xuất báo cáo có mức tác động và kế hoạch hành động. Bản Việt thêm slug không dấu, độ dài tiêu đề cho chữ có dấu, Cốc Cốc, NAP trên Google Maps/Zalo OA. Dành cho chủ web bán hàng, blogger, người làm SEO. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "seo",
+    "website",
+    "google",
+    "marketing",
+    "audit",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/coreyhaines31/marketingskills/tree/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/seo-audit",
+  "license": "MIT",
+  "author": "Corey Haines và cộng tác viên dự án marketingskills"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "kiem-chung-truoc-khi-xong",
+  "title": "Kiểm chứng trước khi báo xong: có bằng chứng mới được nói",
+  "summary": "Skill ngắn nhưng rất đáng cài: cấm AI agent nói 'xong rồi', 'đã sửa', 'test qua' khi chưa chạy lệnh kiểm chứng và đọc kết quả ngay trong lượt đó. Có cổng 5 bước, bảng 'khẳng định nào cần bằng chứng gì', danh sách cờ đỏ và mẫu báo cáo đúng/sai. Dành cho bất kỳ ai giao việc lập trình cho AI và từng bị báo 'xong' mà thực ra chưa chạy. Cài: chép thư mục vào ~/.claude/skills/ hoặc nén ZIP tải lên Claude.ai.",
+  "tags": [
+    "kiem-chung",
+    "chat-luong",
+    "lap-trinh",
+    "claude-code",
+    "codex",
+    "dev"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion",
+  "license": "MIT",
+  "author": "Jesse Vincent (obra) và cộng tác viên dự án Superpowers"
+}

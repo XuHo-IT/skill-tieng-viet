@@ -1,0 +1,17 @@
+{
+  "slug": "lap-ke-hoach-trien-khai",
+  "title": "Lập kế hoạch triển khai chi tiết trước khi viết mã",
+  "summary": "Skill giúp AI agent biến một đặc tả thành kế hoạch triển khai gồm các nhiệm vụ nhỏ: file nào tạo/sửa, chữ ký hàm, test cần viết, lệnh kiểm chứng và commit cho từng bước. Có mẫu phần đầu kế hoạch, mục Ràng buộc chung, Trọng tâm review và bước tự rà soát 5 điểm để tránh kế hoạch mơ hồ hoặc dài hơn cả mã. Dành cho dev indie, trưởng nhóm muốn giao việc cho AI có kiểm soát. Cài: chép thư mục vào ~/.claude/skills/ hoặc nén ZIP tải lên Claude.ai.",
+  "tags": [
+    "ke-hoach",
+    "lap-trinh",
+    "spec",
+    "claude-code",
+    "codex",
+    "quan-ly-du-an"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans",
+  "license": "MIT",
+  "author": "Jesse Vincent (obra) và cộng tác viên dự án Superpowers"
+}

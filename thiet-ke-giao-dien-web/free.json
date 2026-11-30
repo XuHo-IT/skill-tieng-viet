@@ -1,0 +1,17 @@
+{
+  "slug": "thiet-ke-giao-dien-web",
+  "title": "Thiết kế giao diện web có cá tính, không giống mẫu AI",
+  "summary": "Skill hướng dẫn AI thiết kế landing page, trang bán hàng, dashboard như một trưởng nhóm thiết kế: bám vào chủ đề thật, lập hệ token màu/chữ/bố cục trước khi code, tự đối chiếu với 5 kiểu giao diện AI đại trà để tránh, tiết chế chuyển động và viết câu chữ giao diện rõ ràng. Bản Việt thêm lưu ý chọn phông hỗ trợ tiếng Việt, line-height cho chữ có dấu và cách viết thông báo lỗi. Dành cho dev frontend, người tự dựng web bán hàng. Cài: chép thư mục vào ~/.claude/skills/ hoặc nén ZIP tải lên Claude.ai.",
+  "tags": [
+    "thiet-ke",
+    "frontend",
+    "landing-page",
+    "ui",
+    "web",
+    "claude-code"
+  ],
+  "category": "skill",
+  "sourceUrl": "https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/frontend-design",
+  "license": "Apache-2.0",
+  "author": "Anthropic, PBC"
+}
