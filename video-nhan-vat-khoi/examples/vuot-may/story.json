@@ -1,0 +1,56 @@
+{
+  "title": "Vượt chướng ngại trên mây",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "+12%",
+  "snow": false,
+  "cast": {
+    "toi": { "skin": "vang", "shirt": { "color": "#ff9f1c", "style": "tron" }, "pants": "#2c3446", "hat": { "style": "mu-luoi-trai", "color": "#3a86ff" }, "hair": "ngan", "face": "vui" }
+  },
+  "shots": [
+    {
+      "say": "Thử thách hôm nay: bảy bục, không được rơi.",
+      "scene": "vuot-may", "cam": "toan-canh",
+      "actors": [{ "who": "toi", "at": "b1", "do": "vay-tay", "face": "cuoi-to" }],
+      "word": { "text": "7 BỤC", "color": "vang" },
+      "em": ["bảy", "bục"]
+    },
+    {
+      "say": "Bục một, dễ.",
+      "scene": "vuot-may", "cam": "trung", "camDist": 1.9, "camSide": 70,
+      "actors": [{ "who": "toi", "at": "b1", "to": "b2", "do": "chay", "jump": 2.5, "face": "vui" }]
+    },
+    {
+      "say": "Bục hai, có khối đỏ, đừng chạm vào.",
+      "scene": "vuot-may", "cam": "trung", "camDist": 1.9, "camSide": 50,
+      "actors": [{ "who": "toi", "at": "b2", "to": "b3", "do": "chay", "jump": 4, "face": "so" }],
+      "word": { "text": "ĐỪNG CHẠM", "color": "do" }
+    },
+    {
+      "say": "Bục ba và bốn, nhảy liền một mạch.",
+      "scene": "vuot-may",
+      "cuts": [
+        { "cam": "trung", "camDist": 1.9, "camSide": 80, "actors": [{ "who": "toi", "at": "b3", "to": "b4", "do": "chay", "jump": 3, "face": "vui" }] },
+        { "cam": "trung", "camDist": 1.9, "camSide": -70, "actors": [{ "who": "toi", "at": "b4", "to": "b5", "do": "chay", "jump": 3, "face": "cuoi-to" }] }
+      ]
+    },
+    {
+      "say": "Bục năm có thanh xoay, phải canh đúng nhịp.",
+      "scene": "vuot-may", "cam": "toan-canh", "camSide": 90,
+      "actors": [{ "who": "toi", "at": "b5", "do": "nhin-quanh", "face": "nghi-ngo" }]
+    },
+    {
+      "say": "Và tôi đã tới đích, không rơi một lần nào.",
+      "scene": "vuot-may", "fx": ["zoom"],
+      "cuts": [
+        { "cam": "trung", "camDist": 1.9, "camSide": 40, "actors": [{ "who": "toi", "at": "b6", "to": "b7", "do": "chay", "jump": 3.5, "face": "cuoi-to" }] },
+        { "cam": "goc-thap", "actors": [{ "who": "toi", "at": "b7", "do": "co-vu", "face": "tu-hao" }], "word": { "text": "VỀ ĐÍCH!", "color": "xanh" } }
+      ]
+    },
+    {
+      "say": "Bạn qua được bục mấy?",
+      "scene": "vuot-may", "cam": "trung",
+      "actors": [{ "who": "toi", "at": "b7", "do": "nhun-vai", "face": "nghi-ngo" }],
+      "pause": 0.6
+    }
+  ]
+}

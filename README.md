@@ -26,6 +26,12 @@ Tất cả đều miễn phí và giữ nguyên giấy phép gốc (MIT hoặc A
 | `viet-copy-ban-hang` | Viết copy bán hàng | Viết chữ cho landing page, trang sản phẩm, không bịa số liệu | coreyhaines31/marketingskills (`copywriting`) | MIT |
 | `kiem-tra-seo` | Kiểm tra SEO | Kiểm tra SEO kỹ thuật, trên trang, nội dung; xuất báo cáo ưu tiên | coreyhaines31/marketingskills (`seo-audit`) | MIT |
 
+### Skill do MMOwithAI tự làm
+
+| Skill (thư mục) | Tên tiếng Việt | Làm gì | Giấy phép |
+|---|---|---|---|
+| `video-nhan-vat-khoi` | Video kể chuyện nhân vật khối | Từ một ý tưởng ra video 9:16 kể chuyện kiểu game khối: giọng đọc AI tiếng Việt, phụ đề nhảy từng chữ, chữ 3D, đám đông, 8 bối cảnh. Quay trên máy, không tốn API. [Xem video mẫu](https://www.mmowithai.com/resources/video-nhan-vat-khoi) | MIT |
+
 Năm skill lập trình đầu tiên được viết để dùng chung: lên kế hoạch (`lap-ke-hoach-trien-khai`), viết test trước (`viet-test-truoc`), gặp lỗi thì gỡ có hệ thống (`go-loi-co-he-thong`), kiểm chứng trước khi báo xong (`kiem-chung-truoc-khi-xong`), rồi nhờ review (`nho-review-code`). Chúng tham chiếu nhau theo tên mới. Cài riêng lẻ vẫn chạy được.
 
 ## Cách cài
@@ -58,6 +64,7 @@ Các bản Codex có hỗ trợ Agent Skills đọc cùng định dạng thư m�
 |---|---|
 | `bang-tinh-excel` | Python 3, `pip install openpyxl pandas markitdown`, LibreOffice (để tính lại công thức). Claude.ai có sẵn. |
 | `kiem-thu-web-app` | Python 3, `pip install playwright`, `playwright install chromium` |
+| `video-nhan-vat-khoi` | Node.js 18+, ffmpeg, rồi `npm run setup` trong thư mục skill. Cần mạng cho giọng đọc. Chỉ chạy với Claude Code / Codex (cần chạy lệnh trên máy) |
 | `viet-test-truoc`, `go-loi-co-he-thong`, `lap-ke-hoach-trien-khai`, `kiem-chung-truoc-khi-xong`, `nho-review-code` | Dự án có git và có lệnh chạy test |
 | Các skill còn lại | Không cần gì thêm |
 

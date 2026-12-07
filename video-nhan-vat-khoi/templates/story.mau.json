@@ -1,0 +1,41 @@
+{
+  "title": "Tên câu chuyện",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+10%",
+  "time": "ngay",
+  "cast": {
+    "toi": { "skin": "sang", "shirt": { "color": "#c62828", "style": "ao-phao" }, "pants": "#1f2a36", "hair": { "style": "ngan", "color": "#3b2416" }, "face": "binh-thuong" },
+    "ban": { "skin": "ngam", "shirt": { "color": "#1e8f5a", "style": "hoodie" }, "pants": "#2c3446", "hat": { "style": "mu-len", "color": "#f39c12" }, "hair": "ngan", "face": "vui" }
+  },
+  "shots": [
+    {
+      "say": "Câu mở đầu, gây tò mò trong ba giây đầu.",
+      "scene": "lang-tuyet", "cam": "toan-canh",
+      "actors": [{ "who": "toi", "at": "duong", "do": "di", "to": [0, -6] }],
+      "word": { "text": "TỪ KHÓA", "color": "bang" },
+      "em": ["tò", "mò"]
+    },
+    {
+      "say": "Một câu kể, ngắn, chỉ một ý.",
+      "scene": "lang-tuyet", "cam": "doi-dien",
+      "actors": [
+        { "who": "toi", "at": [-2.5, 2, 30], "do": "noi", "talk": true },
+        { "who": "ban", "at": [2.5, 2, -30], "do": "dung", "face": "nghi-ngo" }
+      ]
+    },
+    {
+      "say": "Cú twist, đổi cảnh, đổi góc máy.",
+      "scene": "quang-truong", "time": "chieu",
+      "cuts": [
+        { "cam": "can-mat", "actors": [{ "who": "ban", "at": "giua", "do": "ngac-nhien", "face": "ngac-nhien" }] },
+        { "cam": "tu-tren", "look": [0, 8], "crowd": { "n": 40, "at": [0, 8], "do": "mix", "radius": 10 } }
+      ]
+    },
+    {
+      "say": "Câu hỏi cuối cho người xem?",
+      "scene": "quang-truong", "time": "chieu", "cam": "trung",
+      "actors": [{ "who": "toi", "at": "giua", "do": "nhun-vai", "face": "nghi-ngo" }],
+      "pause": 0.6
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Hành lang phòng 50",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+4%",
+  "cast": {
+    "toi": { "skin": "sang", "shirt": { "color": "#2e5fa8", "style": "hoodie" }, "pants": "#1f2a36", "hair": { "style": "ngan", "color": "#5b3a22" }, "face": "binh-thuong" }
+  },
+  "shots": [
+    {
+      "say": "Khách sạn này có một luật lạ.",
+      "scene": "hanh-lang", "cam": "toan-canh", "camSide": 180, "look": "giua", "lookY": 4,
+      "actors": [{ "who": "toi", "at": "dau", "do": "di", "to": "giua", "hold": "den-pin" }]
+    },
+    {
+      "say": "Đèn tắt, thì không được chạy.",
+      "scene": "hanh-lang", "cam": "trung", "flicker": true,
+      "actors": [{ "who": "toi", "at": "giua", "do": "di", "to": [0, -3], "hold": "den-pin", "face": "nghi-ngo" }],
+      "word": { "text": "KHÔNG CHẠY", "color": "do" },
+      "em": ["không", "được", "chạy"]
+    },
+    {
+      "say": "Tôi đi tới phòng năm mươi thì đèn bắt đầu chớp.",
+      "scene": "hanh-lang", "flicker": true,
+      "cuts": [
+        { "cam": "qua-dam-dong", "actors": [{ "who": "toi", "at": [0, -1, 180], "do": "di", "to": [0, -4], "hold": "den-pin" }] },
+        { "cam": "can-mat", "actors": [{ "who": "toi", "at": [0, -4, 180], "do": "nhin-quanh", "hold": "den-pin", "face": "so" }] }
+      ],
+      "em": ["năm", "mươi"]
+    },
+    {
+      "say": "Phía sau lưng, có tiếng gõ cửa.",
+      "scene": "hanh-lang", "cam": "goc-thap", "camSide": 160, "flicker": true,
+      "actors": [{ "who": "toi", "at": [0, -4, 180], "do": "run", "hold": "den-pin", "face": "so" }],
+      "word": { "text": "CỐC CỐC", "color": "trang" }
+    },
+    {
+      "say": "Tôi quay lại thật chậm,",
+      "scene": "hanh-lang", "cam": "can-mat",
+      "actors": [{ "who": "toi", "at": [0, -4, 0], "do": "dung", "hold": "den-pin", "face": "so" }]
+    },
+    {
+      "say": "và đó chỉ là nhân viên dọn phòng, hỏi tôi có cần thêm khăn không.",
+      "scene": "hanh-lang",
+      "cuts": [
+        { "cam": "trung", "actors": [{ "look": { "skin": "ngam", "shirt": { "color": "#e9e4d8", "style": "vest" }, "hair": "buoi" }, "at": [0, 2, 180], "do": "cam", "hold": "thung", "face": "vui" }] },
+        { "cam": "doi-dien", "actors": [{ "who": "toi", "at": [-1.8, -1, 120], "do": "nhun-vai", "hold": "den-pin", "face": "chan-doi" }, { "look": { "skin": "ngam", "shirt": { "color": "#e9e4d8", "style": "vest" }, "hair": "buoi" }, "at": [1.8, 0.5, -60], "do": "noi", "face": "vui" }] }
+      ],
+      "em": ["thêm", "khăn"]
+    },
+    {
+      "say": "Bạn có dám ở phòng năm mươi không?",
+      "scene": "hanh-lang", "cam": "trung", "flicker": true,
+      "actors": [{ "who": "toi", "at": [0, -4, 0], "do": "nhun-vai", "hold": "den-pin", "face": "nghi-ngo" }],
+      "pause": 0.6
+    }
+  ]
+}

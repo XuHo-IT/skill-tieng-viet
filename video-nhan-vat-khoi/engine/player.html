@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Player</title>
+<style>
+  @font-face { font-family: "Be Vietnam Pro"; src: url("./fonts/BeVietnamPro-Black.ttf") format("truetype"); font-weight: 900; }
+  @font-face { font-family: "Be Vietnam Pro"; src: url("./fonts/BeVietnamPro-ExtraBold.ttf") format("truetype"); font-weight: 800; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #stage, #stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  #cap {
+    position: absolute; left: 50%; top: 61%; transform: translate(-50%, 0);
+    width: 88%; text-align: center; opacity: 0;
+    font: 800 46px/1.12 "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+    color: #fff; letter-spacing: -0.3px;
+    -webkit-text-stroke: 7px #000; paint-order: stroke fill;
+    text-shadow: 0 4px 10px rgba(0,0,0,.45);
+  }
+  #cap.on { opacity: 1; }
+  #cap .em { color: #ff3b3b; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "../node_modules/three/build/three.module.js", "three/addons/": "../node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="cap"></div>
+<div id="flash"></div>
+<script type="module" src="./engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "video-nhan-vat-khoi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skill làm video kể chuyện nhân vật khối (kiểu storytime game khối) — kịch bản → giọng đọc → cảnh 3D → phụ đề từng chữ → MP4 9:16",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "check": "node scripts/check.mjs",
+    "new": "node scripts/new.mjs",
+    "voice": "node scripts/voice.mjs",
+    "render": "node scripts/render.mjs",
+    "make": "node scripts/make.mjs"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.0.0",
+    "playwright": "^1.65.0",
+    "three": "^0.187.0"
+  },
+  "license": "MIT"
+}

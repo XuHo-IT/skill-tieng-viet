@@ -1,0 +1,166 @@
+{
+  "title": "Cái Tết không có củi",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+10%",
+  "time": "ngay",
+  "cast": {
+    "toi": { "skin": "sang", "shirt": { "color": "#c62828", "style": "ao-phao" }, "pants": "#1f2a36", "hair": { "style": "ngan", "color": "#3b2416" }, "extras": ["tai-nghe"], "face": "binh-thuong" },
+    "bo": { "skin": "ngam", "shirt": { "color": "#2f6fb0", "style": "ao-len" }, "pants": "#4a3a2c", "hair": { "style": "mai", "color": "#1a1a1a" }, "face": "binh-thuong" },
+    "thitruong": { "skin": "trang", "shirt": { "color": "#b3122a", "style": "vest" }, "pants": "#141414", "hair": { "style": "bac", "color": "#c9c9c9" }, "face": "binh-thuong" },
+    "bactu": { "skin": "vang", "shirt": { "color": "#2e7d4f", "style": "ao-phao" }, "pants": "#5b6b8c", "hair": { "style": "hoi", "color": "#e8e8e8" }, "extras": ["khan"], "face": "binh-thuong" },
+    "ban": { "skin": "nau", "shirt": { "color": "#1e8f5a", "style": "hoodie" }, "pants": "#2c3446", "hat": { "style": "mu-len", "color": "#f39c12" }, "hair": "ngan", "face": "vui" }
+  },
+  "shots": [
+    {
+      "say": "Ở thị trấn của tôi, mùa đông kéo dài suốt bốn tháng.",
+      "scene": "lang-tuyet", "cam": "toan-canh",
+      "actors": [{ "who": "toi", "at": "duong", "do": "di", "to": [0, -6] }],
+      "word": { "text": "BỐN THÁNG", "color": "bang" },
+      "em": ["bốn", "tháng"]
+    },
+    {
+      "say": "Năm nào cũng vậy, cả nhà tôi chỉ chờ đến Tết.",
+      "scene": "lang-tuyet", "cam": "doi-dien",
+      "actors": [
+        { "who": "bo", "at": [-2.5, 2, 30], "do": "xuc-tuyet", "hold": "xeng" },
+        { "who": "toi", "at": [2.5, 2, -30], "do": "vay-tay", "face": "vui" }
+      ]
+    },
+    {
+      "say": "Cho đến khi ông thị trưởng bước lên bục,",
+      "scene": "quang-truong", "time": "chieu", "cam": "qua-dam-dong",
+      "actors": [{ "who": "thitruong", "at": "buc", "do": "dung" }],
+      "crowd": { "n": 44, "at": "dam-dong", "do": "dung", "radius": 9 }
+    },
+    {
+      "say": "và tuyên bố một điều không ai ngờ tới.",
+      "scene": "quang-truong", "time": "chieu", "cam": "can-mat",
+      "actors": [{ "who": "thitruong", "at": "buc", "do": "noi", "talk": true }]
+    },
+    {
+      "say": "Năm nay, thị trấn sẽ không có Tết.",
+      "scene": "quang-truong", "time": "chieu",
+      "cuts": [
+        { "cam": "goc-thap", "actors": [{ "who": "thitruong", "at": "buc", "do": "chi", "talk": true }] },
+        { "cam": "trung", "fx": ["lac"], "actors": [{ "who": "toi", "at": [0, 9, 180], "do": "ngac-nhien", "face": "ngac-nhien" }], "crowd": { "n": 30, "at": [0, 12], "do": "ngac-nhien", "face": "ngac-nhien", "radius": 7 }, "word": { "text": "KHÔNG CÓ TẾT", "color": "do" } }
+      ],
+      "em": ["không", "có", "tết"]
+    },
+    {
+      "say": "Cả quảng trường im phăng phắc.",
+      "scene": "quang-truong", "time": "chieu", "cam": "tu-tren",
+      "look": [0, 6], "actors": [{ "who": "thitruong", "at": "buc", "do": "cui-dau" }],
+      "crowd": { "n": 70, "at": [0, 9], "do": "dung", "face": "buon", "radius": 11 }
+    },
+    {
+      "say": "Kho củi của thị trấn đã cháy sạch sau trận bão tuyết.",
+      "scene": "lang-tuyet", "cam": "trung", "camSide": 15,
+      "actors": [{ "who": "bactu", "at": [3, 2, -20], "do": "nhun-vai", "face": "buon" }],
+      "props": [{ "type": "kho", "burnt": true, "at": [-4, -6, 10] }],
+      "sign": { "text": "KHO CỦI\nHẾT RỒI", "at": [-8.5, -1.5, 15], "w": 6, "h": 3.4 }
+    },
+    {
+      "say": "Không có củi, không ai dám mở tiệc.",
+      "scene": "trong-nha", "cam": "doi-dien", "food": false,
+      "actors": [
+        { "who": "bo", "at": "ban-trai", "do": "ngoi-buon", "face": "buon", "ghe": true },
+        { "who": "toi", "at": "ban-phai", "do": "ngoi", "face": "buon", "ghe": true }
+      ]
+    },
+    {
+      "say": "Tối đó, bố tôi ngồi bên cửa sổ rất lâu.",
+      "scene": "trong-nha", "time": "toi", "cam": "nghieng",
+      "actors": [{ "who": "bo", "at": "ghe", "do": "ngoi", "face": "chan-doi" }]
+    },
+    {
+      "say": "Rồi bố quay sang, nói một câu mà tôi nhớ mãi.",
+      "scene": "trong-nha", "time": "toi", "cam": "can-mat",
+      "actors": [{ "who": "bo", "at": "ghe", "do": "ngoi", "face": "binh-thuong" }]
+    },
+    {
+      "say": "Tết không nằm ở củi đâu, con ạ.",
+      "scene": "trong-nha", "time": "toi", "cam": "can-mat", "camSide": -20,
+      "actors": [{ "who": "bo", "at": "ghe", "do": "ngoi", "face": "vui", "talk": true }],
+      "word": { "text": "TẾT", "color": "vang" },
+      "em": ["tết"]
+    },
+    {
+      "say": "Sáng hôm sau, bố đi gõ cửa từng nhà.",
+      "scene": "cua-nha", "cam": "trung", "camSide": 150,
+      "actors": [{ "who": "bo", "at": [0, 4.5, 180], "do": "go-cua" }]
+    },
+    {
+      "say": "Nhà thì góp một khúc gỗ,",
+      "scene": "cua-nha", "cam": "doi-dien",
+      "actors": [
+        { "who": "bo", "at": [-2.2, 6, 50], "do": "dung" },
+        { "look": { "shirt": { "color": "#7b5aa6", "style": "ao-len" }, "hair": { "style": "buoi", "color": "#2b1a10" }, "skin": "sang" }, "at": [2.2, 6, -50], "do": "cam", "hold": "go", "face": "vui" }
+      ]
+    },
+    {
+      "say": "bác Tư thì góp luôn cái ghế gãy.",
+      "scene": "cua-nha", "cam": "trung", "houseColor": "#4f8a5b",
+      "actors": [{ "who": "bactu", "at": "truoc", "do": "cam", "hold": "ghe", "face": "tu-hao" }],
+      "word": { "text": "GHẾ GÃY", "color": "trang" }
+    },
+    {
+      "say": "Còn bọn trẻ con chúng tôi, góp cả que kem.",
+      "scene": "lang-tuyet", "cam": "doi-dien",
+      "actors": [
+        { "who": "toi", "at": [-2, 2, 25], "do": "gio-bang", "hold": "que-kem", "face": "tu-hao" },
+        { "who": "ban", "at": [2, 2, -25], "do": "co-vu", "face": "cuoi-to" }
+      ],
+      "word": { "text": "QUE KEM", "color": "vang" },
+      "em": ["que", "kem"]
+    },
+    {
+      "say": "Đến chiều, giữa quảng trường có một đống lửa thật to.",
+      "scene": "dong-lua", "time": "toi", "cam": "toan-canh",
+      "look": [0, 4], "lookY": 3,
+      "crowd": { "n": 50, "at": [0, 4], "do": "mix", "radius": 13, "depth": 1 }
+    },
+    {
+      "say": "Cả thị trấn kéo ra, mỗi nhà mang theo một món ăn.",
+      "scene": "dong-lua", "time": "toi", "cam": "trung", "camSide": 25,
+      "actors": [
+        { "who": "bo", "at": [-3, 14, 180], "do": "di", "to": [-3, 10], "hold": "dia" },
+        { "who": "toi", "at": [1, 15, 180], "do": "di", "to": [1, 11], "face": "vui" }
+      ],
+      "crowd": { "n": 26, "at": [0, 3], "do": "mix", "radius": 10, "depth": 1, "face": "vui" }
+    },
+    {
+      "say": "Ông thị trưởng đứng nhìn hồi lâu, rồi lặng lẽ giơ một tấm bảng.",
+      "scene": "dong-lua", "time": "toi",
+      "cuts": [
+        { "cam": "can-mat", "actors": [{ "who": "thitruong", "at": [0, -6, 0], "do": "dung", "face": "chan-doi" }] },
+        { "cam": "trung", "actors": [{ "who": "thitruong", "at": [0, -6, 0], "do": "gio-bang", "hold": "bang:CẢM ƠN!", "face": "khoc" }] }
+      ]
+    },
+    {
+      "say": "Đó là cái Tết ấm nhất mà thị trấn từng có.",
+      "scene": "dong-lua", "time": "toi", "cam": "tu-tren",
+      "look": [0, 4], "fx": ["zoom"],
+      "crowd": { "n": 60, "at": [0, 4], "do": "mix", "face": "cuoi-to", "radius": 15, "depth": 1, "signs": { "text": "TẾT!", "chance": 0.08 } },
+      "word": { "text": "ẤM NHẤT", "color": "vang" },
+      "em": ["ấm", "nhất"]
+    },
+    {
+      "say": "Còn bố tôi, đến giờ vẫn bảo,",
+      "scene": "dong-lua", "time": "toi", "cam": "can-mat",
+      "actors": [{ "who": "bo", "at": [-4, 9, 160], "do": "noi", "face": "vui", "talk": true }]
+    },
+    {
+      "say": "tất cả là nhờ cây que kem của tôi.",
+      "scene": "dong-lua", "time": "toi", "cam": "goc-thap", "fx": ["zoom"],
+      "actors": [{ "who": "toi", "at": [2, 9, 160], "do": "gio-bang", "hold": "que-kem", "face": "tu-hao" }],
+      "word": { "text": "QUE KEM", "color": "vang" },
+      "em": ["que", "kem"]
+    },
+    {
+      "say": "Bạn có tin không?",
+      "scene": "dong-lua", "time": "toi", "cam": "trung",
+      "actors": [{ "who": "toi", "at": [2, 9, 160], "do": "nhun-vai", "face": "nghi-ngo" }],
+      "pause": 0.6
+    }
+  ]
+}

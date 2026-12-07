@@ -1,0 +1,63 @@
+{
+  "title": "Kiểm tra 15 phút",
+  "voice": "vi-VN-NamMinhNeural",
+  "rate": "+12%",
+  "cast": {
+    "toi": { "skin": "sang", "shirt": { "color": "#d9dde3", "style": "tron" }, "pants": "#1f2a5a", "hair": { "style": "xu", "color": "#2b1a10" }, "face": "binh-thuong" },
+    "co": { "skin": "ngam", "shirt": { "color": "#7b5aa6", "style": "ao-len" }, "pants": "#2c2c2c", "hair": { "style": "buoi", "color": "#1a1a1a" }, "face": "nghi-ngo" },
+    "ban": { "skin": "nau", "shirt": { "color": "#d9dde3", "style": "tron" }, "pants": "#1f2a5a", "hair": { "style": "ngan", "color": "#1a1a1a" }, "face": "vui" }
+  },
+  "shots": [
+    {
+      "say": "Sáng thứ Hai, cô bước vào lớp và nói đúng bốn chữ.",
+      "scene": "lop-hoc", "board": "", "cam": "trung", "camSide": -15,
+      "actors": [{ "who": "co", "at": "bang", "do": "di", "to": [0, -9], "face": "nghi-ngo" }]
+    },
+    {
+      "say": "Kiểm tra mười lăm phút.",
+      "scene": "lop-hoc", "board": "KIỂM TRA\n15 PHÚT", "cam": "goc-thap", "fx": ["zoom"],
+      "actors": [{ "who": "co", "at": "bang", "do": "chi", "face": "gian", "talk": true }],
+      "em": ["mười", "lăm", "phút"]
+    },
+    {
+      "say": "Cả lớp im phăng phắc.",
+      "scene": "lop-hoc", "board": "KIỂM TRA\n15 PHÚT", "cam": "toan-canh", "camSide": 180, "look": [0, 4], "lookY": 3,
+      "actors": [
+        { "who": "toi", "at": "ghe-5", "do": "ngoi", "face": "so" },
+        { "who": "ban", "at": "ghe-4", "do": "ngoi", "face": "ngac-nhien" },
+        { "look": { "skin": "vang", "shirt": { "color": "#d9dde3" }, "hair": "dai" }, "at": "ghe-6", "do": "ngoi", "face": "so" },
+        { "look": { "skin": "ngam", "shirt": { "color": "#d9dde3" }, "hair": "mai" }, "at": "ghe-2", "do": "ngoi", "face": "buon" },
+        { "look": { "skin": "sang", "shirt": { "color": "#d9dde3" }, "hair": "buoi" }, "at": "ghe-8", "do": "ngoi", "face": "so" }
+      ]
+    },
+    {
+      "say": "Tôi nhìn tờ đề, và nhận ra mình chưa học chữ nào.",
+      "scene": "lop-hoc", "board": "KIỂM TRA\n15 PHÚT",
+      "cuts": [
+        { "cam": "trung", "actors": [{ "who": "toi", "at": "ghe-5", "do": "ngoi", "face": "binh-thuong" }] },
+        { "cam": "can-mat", "fx": ["lac"], "actors": [{ "who": "toi", "at": "ghe-5", "do": "run", "face": "so" }], "word": { "text": "CHƯA HỌC", "color": "bang" } }
+      ],
+      "em": ["chưa", "học"]
+    },
+    {
+      "say": "Thằng bạn bên cạnh thì đang cười.",
+      "scene": "lop-hoc", "board": "KIỂM TRA\n15 PHÚT", "cam": "can-mat",
+      "actors": [{ "who": "ban", "at": "ghe-4", "do": "ngoi", "face": "cuoi-to" }]
+    },
+    {
+      "say": "Hóa ra, nó cũng chưa học, nhưng nó quen rồi.",
+      "scene": "lop-hoc", "board": "KIỂM TRA\n15 PHÚT", "cam": "doi-dien",
+      "actors": [
+        { "who": "ban", "at": "ghe-4", "do": "ngoi", "face": "tu-hao" },
+        { "who": "toi", "at": "ghe-5", "do": "ngoi", "face": "chan-doi" }
+      ],
+      "word": { "text": "QUEN RỒI", "color": "vang" }
+    },
+    {
+      "say": "Bạn ngồi cạnh ai trong giờ kiểm tra?",
+      "scene": "lop-hoc", "board": "KIỂM TRA\n15 PHÚT", "cam": "trung",
+      "actors": [{ "who": "toi", "at": "ghe-5", "do": "nhun-vai", "face": "nghi-ngo" }],
+      "pause": 0.6
+    }
+  ]
+}
