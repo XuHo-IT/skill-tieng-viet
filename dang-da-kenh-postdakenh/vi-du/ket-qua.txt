@@ -1,0 +1,196 @@
+$ python scripts/pdk.py dang --plan vi-du/plan-thu.json --bay-gio "2026-12-11 15:30"
+
+=== 1. video-dai-co-loi · short · 12/12/2026 20:15 giờ VN = 2026-12-12T13:15:00Z UTC
+Kênh: facebook 101, tiktok 102, youtube 103, threads 104
+Media: video-100s.mp4
+  LỖI      [facebook 101] video 100 s dài hơn 90 s nên không lên Reels được — dùng loai 'post' + video_format FEED
+  LỖI      [threads 104] bài VIDEO kèm topic_tag hay lỗi khi đăng — bỏ topic_tag cho bài video
+  CẢNH BÁO [tiktok 102] privacy_level = SELF_ONLY (mặc định) → bài chỉ một nhóm/chỉ mình bạn xem; muốn công khai đặt PUBLIC_TO_EVERYONE
+  CẢNH BÁO [youtube 103] privacy_status = private (mặc định) → video không công khai
+Payload sẽ gửi (POST /posts):
+{
+  "type": "short",
+  "caption": "Video 100 giây — thử lỗi Reels và Threads",
+  "channels": [
+    {
+      "channel_id": 101,
+      "options": {
+        "caption": "Bản đầy đủ cho Facebook."
+      }
+    },
+    {
+      "channel_id": 102,
+      "options": {
+        "title": "Bản TikTok #fyp"
+      }
+    },
+    {
+      "channel_id": 103,
+      "options": {
+        "title": "Tiêu đề YouTube",
+        "description": "Mô tả #Shorts"
+      }
+    },
+    {
+      "channel_id": 104,
+      "options": {
+        "text": "Bản Threads ngắn.",
+        "topic_tag": "Mẹo bếp"
+      }
+    }
+  ],
+  "media": [
+    {
+      "upload_id": "<upload_id của video-100s.mp4>"
+    }
+  ],
+  "schedule": {
+    "type": "SCHEDULED",
+    "scheduled_at": "2026-12-12T13:15:00Z"
+  }
+}
+
+=== 2. anh-carousel-co-loi · post · 10/12/2026 12:20 giờ VN = 2026-12-10T05:20:00Z UTC
+Kênh: tiktok 102, instagram 105, threads 104
+Media: anh-1.png, anh-2.jpg
+  LỖI      giờ hẹn 10/12 12:20 (giờ VN) đã qua
+  LỖI      [tiktok 102] TikTok chế độ ảnh không nhận PNG — đổi sang JPEG/WebP
+  LỖI      [threads 104] comment đầu chỉ chạy trên Facebook, Instagram, YouTube, LinkedIn
+  CẢNH BÁO [tiktok 102] bài ảnh TikTok chưa có auto_add_music: true → lên không có nhạc
+  CẢNH BÁO [instagram 105] caption Instagram có 7 hashtag — Instagram chỉ cho tối đa 5
+Payload sẽ gửi (POST /posts):
+{
+  "type": "post",
+  "caption": "Bài ảnh — thử lỗi PNG, giờ đã qua, quá hashtag",
+  "channels": [
+    {
+      "channel_id": 102,
+      "options": {
+        "title": "Ba mẹo giữ rau tươi",
+        "description": "Bản đầy đủ",
+        "privacy_level": "PUBLIC_TO_EVERYONE"
+      }
+    },
+    {
+      "channel_id": 105,
+      "options": {
+        "caption": "Ba mẹo giữ rau tươi lâu. #bep #rau #meobep #nauan #giadinh #suckhoe #monngon"
+      }
+    },
+    {
+      "channel_id": 104,
+      "options": {
+        "text": "Ba mẹo giữ rau tươi lâu.",
+        "topic_tag": "Mẹo bếp"
+      },
+      "first_comments": [
+        "Bạn giữ rau bằng cách nào?"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "upload_id": "<upload_id của anh-1.png>"
+    },
+    {
+      "upload_id": "<upload_id của anh-2.jpg>"
+    }
+  ],
+  "schedule": {
+    "type": "SCHEDULED",
+    "scheduled_at": "2026-12-10T05:20:00Z"
+  }
+}
+
+=== 3. video-chuan · short · 12/12/2026 12:10 giờ VN = 2026-12-12T05:10:00Z UTC
+Kênh: facebook 101, tiktok 102, youtube 103, threads 104
+Media: video-30s.mp4
+  OK
+Payload sẽ gửi (POST /posts):
+{
+  "type": "short",
+  "caption": "Video 30 giây đúng luật — 4 kênh",
+  "channels": [
+    {
+      "channel_id": 101,
+      "options": {
+        "caption": "Bản đầy đủ cho Facebook. Bạn đã thử chưa?"
+      },
+      "first_comments": [
+        "Bạn hay giữ rau trong ngăn nào?"
+      ]
+    },
+    {
+      "channel_id": 102,
+      "options": {
+        "title": "Giữ rau tươi 5 ngày #meobep #fyp",
+        "privacy_level": "PUBLIC_TO_EVERYONE"
+      }
+    },
+    {
+      "channel_id": 103,
+      "options": {
+        "title": "Giữ rau tươi 5 ngày bằng khăn giấy",
+        "description": "Mẹo bếp. #Shorts",
+        "privacy_status": "public"
+      }
+    },
+    {
+      "channel_id": 104,
+      "options": {
+        "text": "Giữ rau tươi 5 ngày chỉ bằng khăn giấy và hộp kín. Bạn đã thử chưa?"
+      }
+    }
+  ],
+  "media": [
+    {
+      "upload_id": "<upload_id của video-30s.mp4>"
+    }
+  ],
+  "schedule": {
+    "type": "SCHEDULED",
+    "scheduled_at": "2026-12-12T05:10:00Z"
+  }
+}
+
+CHẠY THỬ: không gửi gì. 5 lỗi. Đã xác nhận với người dùng thì chạy lại kèm --that.
+(mã thoát 1)
+
+$ python scripts/pdk.py dang --plan vi-du/plan-thu.json --that --bay-gio "2026-12-11 15:30"
+LỖI: còn 5 lỗi — sửa plan rồi chạy lại, chưa đăng bài nào.
+
+=== 1. video-dai-co-loi · short · 12/12/2026 20:15 giờ VN = 2026-12-12T13:15:00Z UTC
+Kênh: facebook 101, tiktok 102, youtube 103, threads 104
+Media: video-100s.mp4
+  LỖI      [facebook 101] video 100 s dài hơn 90 s nên không lên Reels được — dùng loai 'post' + video_format FEED
+  LỖI      [threads 104] bài VIDEO kèm topic_tag hay lỗi khi đăng — bỏ topic_tag cho bài video
+  CẢNH BÁO [tiktok 102] privacy_level = SELF_ONLY (mặc định) → bài chỉ một nhóm/chỉ mình bạn xem; muốn công khai đặt PUBLIC_TO_EVERYONE
+  CẢNH BÁO [youtube 103] privacy_status = private (mặc định) → video không công khai
+
+=== 2. anh-carousel-co-loi · post · 10/12/2026 12:20 giờ VN = 2026-12-10T05:20:00Z UTC
+Kênh: tiktok 102, instagram 105, threads 104
+Media: anh-1.png, anh-2.jpg
+  LỖI      giờ hẹn 10/12 12:20 (giờ VN) đã qua
+  LỖI      [tiktok 102] TikTok chế độ ảnh không nhận PNG — đổi sang JPEG/WebP
+  LỖI      [threads 104] comment đầu chỉ chạy trên Facebook, Instagram, YouTube, LinkedIn
+  CẢNH BÁO [tiktok 102] bài ảnh TikTok chưa có auto_add_music: true → lên không có nhạc
+  CẢNH BÁO [instagram 105] caption Instagram có 7 hashtag — Instagram chỉ cho tối đa 5
+
+=== 3. video-chuan · short · 12/12/2026 12:10 giờ VN = 2026-12-12T05:10:00Z UTC
+Kênh: facebook 101, tiktok 102, youtube 103, threads 104
+Media: video-30s.mp4
+  OK
+(mã thoát 1)
+
+$ python scripts/pdk.py kenh   (không có key)
+LỖI: chưa có API key. Đặt biến môi trường POSTDAKENH_API_KEY, hoặc chạy kèm --env <file .env> có dòng POSTDAKENH_API_KEY=... Key lấy trong PostĐaKênh: Cài đặt → Dự án → API Key.
+(mã thoát 2)
+
+$ POSTDAKENH_API_KEY=khoa-gia-de-thu python scripts/pdk.py kenh
+LỖI: API trả 401 INVALID_API_KEY: Invalid API key 
+  → API key sai hoặc đã bị thu hồi. Lấy key mới trong PostĐaKênh: Cài đặt → Dự án → API Key.
+(mã thoát 2)
+
+$ python scripts/pdk.py dang --plan khong-co.json
+LỖI: không thấy file khong-co.json
+(mã thoát 2)

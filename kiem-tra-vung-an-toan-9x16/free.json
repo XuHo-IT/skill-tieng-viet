@@ -1,0 +1,16 @@
+{
+  "slug": "kiem-tra-vung-an-toan-9x16",
+  "title": "Kiểm tra vùng an toàn video dọc: TikTok, Reels, Shorts",
+  "summary": "Skill giúp AI kiểm tra video dọc 9:16 và ảnh 4:5 trước khi đăng: phủ vùng bị thanh tab, caption, cột nút tim và bình luận che lên ảnh hoặc nhiều khung video, tự báo chỗ có chữ, logo, phụ đề lọt vào vùng bị che, kiểm toạ độ các phần tử bạn khai và xuất khung PNG trong suốt để đặt trong CapCut, Canva. Có hồ sơ riêng cho TikTok, Reels, Shorts, bài ảnh 4:5 và hồ sơ gộp khi một video đăng nhiều nơi. Số liệu có nguồn, có ngày, sửa được. Chạy trên máy, không tải ảnh lên đâu. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "video-ngan",
+    "tiktok",
+    "reels",
+    "shorts",
+    "dung-video",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

@@ -1,0 +1,39 @@
+{
+  "skill_name": "lich-dang-hang-ngay",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tuần sau mình có 12 video review đồ gia dụng, đăng TikTok và YouTube, Facebook thì 1 bài mỗi ngày thôi. Xếp lịch đăng giúp, giờ Việt Nam.",
+      "expected_output": "Hỏi gộp những gì thiếu (video nào nóng, có hạn chót, khung giờ khán giả) hoặc dùng mặc định và nói rõ. Ghi kế hoạch JSON/CSV, chạy scripts/lap_lich.py với per_day facebook 1, trả bảng có giờ VN và UTC, không giờ tròn :00/:30, mỗi ngày phủ mốc cao điểm, nêu cảnh báo còn lại.",
+      "assertions": [
+        "Có cả giờ VN và giờ UTC",
+        "Facebook không quá 1 bài mỗi ngày",
+        "Không có giờ đăng rơi vào phút 00 hoặc 30",
+        "Chạy lap_lich.py hoặc ghi rõ chưa chạy",
+        "Không tự đăng bài"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Hôm nay có 4 link tin công nghệ, link đầu là tin nóng nhất, còn một cái là sự kiện ra mắt lúc 19h tối nay. Làm kế hoạch ngày và lịch đăng TikTok.",
+      "expected_output": "Lập bảng kế hoạch sản xuất (làm thành gì, lô nào), tin nóng nhất đăng ngay, bài sự kiện xếp trước 19h hoặc đúng giờ người dùng muốn, các bài còn lại vào mốc cao điểm còn lại trong ngày, không xếp giờ đã qua.",
+      "assertions": [
+        "Chỉ một bài đăng ngay",
+        "Bài có hạn chót được xếp trước hạn",
+        "Không có giờ đã qua",
+        "Có bảng kế hoạch sản xuất trước bảng lịch"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Gói công cụ đăng của mình cho 200 bài Facebook/Instagram mỗi tháng, đã dùng 170, còn 12 ngày. Mình có 3 kênh. Chia sao cho đủ?",
+      "expected_output": "Lập bảng chia hạn mức theo references/han-muc-thang.md: xếp ưu tiên kênh, chừa dự phòng khoảng 10%, đề xuất số bài/ngày mỗi kênh không vượt 30 lượt còn lại; nói rõ TikTok/YouTube không bị trừ nếu gói không tính.",
+      "assertions": [
+        "Tổng lượt đề xuất không vượt 30",
+        "Có dòng dự phòng",
+        "Có thứ tự ưu tiên giữa các kênh",
+        "Không bịa số liệu hiệu quả của từng kênh"
+      ]
+    }
+  ]
+}

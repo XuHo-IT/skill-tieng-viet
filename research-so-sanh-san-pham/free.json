@@ -1,0 +1,16 @@
+{
+  "slug": "research-so-sanh-san-pham",
+  "title": "So sánh sản phẩm trước khi mua: giá theo ngày, dấu hiệu hàng giả",
+  "summary": "Skill giúp AI so sánh 2–4 sản phẩm cùng loại từ trang chính hãng, chuỗi bán lẻ lớn và gian hàng Mall trên Shopee, Lazada, TikTok Shop, Tiki. Giá luôn kèm ngày và nơi bán, tính giá theo đơn vị (đ/ml, đ/lít dùng được, đ/ngày dùng), ghi cả hai khi các nguồn ghi khác nhau. Script lập bảng so sánh và báo dấu hiệu nên cẩn thận: giá thấp bất thường, giá gạch ảo, shop ít đánh giá, hàng xách tay, thiếu số công bố hay bảo hành. Kết luận theo nhu cầu, không chèn link mua, không đăng nhập hay cào sàn. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "so-sanh-san-pham",
+    "mua-sam",
+    "shopee",
+    "hang-gia",
+    "nghien-cuu",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

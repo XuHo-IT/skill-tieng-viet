@@ -1,0 +1,3 @@
+  codex : codex-cli 0.167.0-alpha.3.2 | Logged in using ChatGPT | %LOCALAPPDATA%\OpenAI\Codex\bin\14b838c1d074ff01\codex.exe
+  agy   : 1.5.29 | %LOCALAPPDATA%\agy\bin\agy.EXE
+  gemini: có Gemini CLI, nhưng CLI này không có công cụ vẽ ảnh sẵn — skill không dùng (xem SKILL.md)

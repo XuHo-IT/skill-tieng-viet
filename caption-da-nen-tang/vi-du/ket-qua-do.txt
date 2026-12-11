@@ -1,0 +1,32 @@
+$ python scripts/do_caption.py vi-du/caption.md --khong-emoji
+Mục                Ký tự  Threads  Giới hạn  Hashtag  Emoji  Kết quả
+----------------------------------------------------------------------
+facebook             603      603     63206        5      0  OK
+instagram            506      506      2200        5      0  OK
+threads              258      258       500        0      0  OK
+tiktok               188      188      2200        5      0  OK
+youtube-tieu-de       54       54       100        0      0  OK
+youtube-mo-ta        497      497      5000        4      0  OK
+
+
+6 mục, tất cả OK.
+(mã thoát 0)
+
+$ python scripts/do_caption.py vi-du/caption-ban-nhap-loi.md --khong-emoji
+Mục                Ký tự  Threads  Giới hạn  Hashtag  Emoji  Kết quả
+----------------------------------------------------------------------
+instagram            164      173      2200        8      3  SỬA
+threads              544      592       500        2      6  SỬA
+youtube-tieu-de       98       98       100        0      0  OK
+
+[SỬA]   instagram: 8 hashtag, tối đa 5
+[SỬA]   instagram: có 3 emoji (đã chọn không dùng emoji)
+[SỬA]   instagram: còn định dạng Markdown (**, __, # tiêu đề) — mạng xã hội không hiện in đậm
+[CHÚ Ý] instagram: chưa thấy câu hỏi kết
+[SỬA]   threads: dài 592/500, cần bớt 92
+[SỬA]   threads: 2 hashtag, tối đa 1
+[SỬA]   threads: có 6 emoji (đã chọn không dùng emoji)
+[CHÚ Ý] youtube-tieu-de: trên 70 ký tự dễ bị cắt trên điện thoại
+
+3 mục, 2 mục cần sửa.
+(mã thoát 1)

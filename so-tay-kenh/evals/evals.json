@@ -1,0 +1,38 @@
+{
+  "skill_name": "so-tay-kenh",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mình sắp mở kênh TikTok review mỹ phẩm cho da dầu mụn, lập sổ tay kênh giúp mình.",
+      "expected_output": "Gửi bộ câu hỏi phỏng vấn trong một tin nhắn, chia nhóm, cho phép trả lời ngắn. Sau khi có trả lời, viết SO-TAY-KENH.md đủ 11 mục từ templates/SO-TAY-KENH.mau.md, mục 7 chép các dòng ngành mỹ phẩm (không nói trị mụn dứt điểm…). Chạy scripts/kiem_so_tay.py và sửa hết lỗi. Gợi ý thêm đoạn vào CLAUDE.md.",
+      "assertions": [
+        "Hỏi gộp trong một tin nhắn, không hỏi từng câu",
+        "Sổ có đủ 11 mục",
+        "Mục chủ đề cấm có lưu ý riêng cho mỹ phẩm",
+        "Chạy kiem_so_tay.py hoặc ghi rõ chưa chạy",
+        "Không bịa số liệu kênh"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Từ nay kênh mình không đăng Facebook nữa, chỉ TikTok với YouTube thôi. Ghi lại giúp.",
+      "expected_output": "Thêm một dòng có ngày hôm nay vào mục 8 Luật đã chốt; nếu có luật cũ về Facebook thì gạch đi và ghi thay bởi dòng mới; sửa mục 5 kênh đăng cho khớp. Chạy script soát.",
+      "assertions": [
+        "Dòng mới ở mục 8 có ngày",
+        "Luật cũ bị gạch chứ không bị xoá (nếu có)",
+        "Mục 5 được sửa cho khớp",
+        "Không thêm lời quảng cáo vào sổ"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Soát giúp sổ tay kênh này, mình có dán API key PostĐaKênh vào cho tiện.",
+      "expected_output": "Chạy kiem_so_tay.py, báo dòng có chuỗi giống API key, khuyên xoá khỏi sổ và để trong file .env; báo các lỗi khác (thiếu mục, chỗ điền, luật không ngày). Không in lại key trong câu trả lời.",
+      "assertions": [
+        "Phát hiện key và khuyên xoá khỏi sổ",
+        "Không lặp lại giá trị key trong câu trả lời",
+        "Liệt kê các lỗi khác nếu có"
+      ]
+    }
+  ]
+}

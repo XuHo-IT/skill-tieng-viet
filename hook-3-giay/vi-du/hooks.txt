@@ -1,0 +1,14 @@
+# 10 hook (kiểu ghi trong ngoặc ở file ket-qua.md)
+Tách họ tên 300 dòng chỉ bằng Ctrl + E
+Đừng tách họ tên bằng tay nữa
+Dân văn phòng mà còn gõ tay họ tên thì xem cái này
+300 dòng, chưa tới 1 giây
+Mình thử tách 300 tên bằng tay, mất 25 phút
+Vì sao Excel tự đoán được bạn định gõ gì?
+Hàm phức tạp? Không cần, chỉ một phím tắt
+Gõ tay và Ctrl + E, chênh nhau 25 phút
+3 phím tắt Excel dân văn phòng nên biết
+Sếp cần file trong 5 phút, mà còn 300 dòng
+# 2 câu bẫy để thử script
+Xin chào mọi người, hôm nay mình sẽ chia sẻ với các bạn một mẹo Excel rất hay
+Bí mật Excel chấn động mà 99% người không biết, đảm bảo 100% hiệu quả

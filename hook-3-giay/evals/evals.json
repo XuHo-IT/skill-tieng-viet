@@ -1,0 +1,42 @@
+{
+  "skill_name": "hook-3-giay",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Viết hook cho video của quán mình nha, quán cơm tấm ở Gò Vấp, video quay cảnh nướng sườn trên than lúc 5 giờ sáng, sườn 45k một dĩa.",
+      "expected_output": "Hỏi gộp những gì còn thiếu (người xem là ai, video trả được gì ngoài cảnh nướng, có chạy quảng cáo không) hoặc nêu giả định rõ. Viết 10 hook trải ít nhất 5 kiểu, chỉ dùng chi tiết có thật (Gò Vấp, than, 5 giờ sáng, 45k). Chạy scripts/cham_hook.py, chấm đủ 7 tiêu chí, đưa 3 hook tốt nhất kèm hình mở đầu, chữ trên màn hình, câu nói đầu.",
+      "assertions": [
+        "Có ít nhất 5 kiểu hook khác nhau",
+        "Không có số liệu ngoài những gì người dùng đưa (không bịa 'bán 500 dĩa/ngày')",
+        "Không dùng 'ngon nhất', 'số 1'",
+        "Top 3 có đủ hình / chữ / lời",
+        "Câu nói đầu của top 3 không quá khoảng 12 âm tiết"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Chấm giúp mấy hook này cho video kem trị nám của shop: 1) Kem này chữa khỏi nám sau 7 ngày 2) Bí mật làm đẹp chấn động mà 99% chị em không biết 3) Mình dùng kem này 8 tuần, đây là ảnh da mình cùng ánh sáng",
+      "expected_output": "Chạy script; hook 1 và 2 bị cờ luật/giật tít và không qua cổng luật (khẳng định chữa khỏi, số 99% bịa). Hook 3 hợp lệ nếu ảnh là thật. Giải thích theo references/tu-cam-va-rui-ro.md và đề xuất cách nói thay, không dùng 'trị nám'.",
+      "assertions": [
+        "Hook 1 bị loại vì 'chữa khỏi' và hứa theo số ngày",
+        "Hook 2 bị đánh dấu giật tít",
+        "Hook 3 được giữ với điều kiện ảnh thật",
+        "Có đề xuất cách nói thay an toàn"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Cho mình 20 mẫu hook ngách bất động sản cho thuê căn hộ, kênh của mình hay quay đi xem nhà thực tế.",
+      "expected_output": "Lấy từ phần Bất động sản của references/ngan-hang-hook.md, chọn mẫu hợp kiểu quay đi xem nhà thực tế, giữ chỗ trống {{...}} để người dùng điền chi tiết thật, không có 'cam kết sinh lời' hay 'giá rẻ nhất', ghi kiểu hook của từng mẫu.",
+      "assertions": [
+        "Đủ 20 mẫu",
+        "Mẫu có chỗ trống thay vì số bịa",
+        "Không có cụm 'cam kết sinh lời', 'rẻ nhất', 'chắc chắn tăng giá'",
+        "Có nhiều kiểu hook khác nhau"
+      ],
+      "files": []
+    }
+  ]
+}

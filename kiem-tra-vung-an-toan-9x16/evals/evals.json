@@ -1,0 +1,42 @@
+{
+  "skill_name": "kiem-tra-vung-an-toan-9x16",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mình vừa dựng xong video review-noi-chien.mp4 (1080x1920), đăng cả TikTok, Reels và Shorts. Kiểm giúp chữ với phụ đề có bị che không.",
+      "expected_output": "Dùng hồ sơ chung (đăng nhiều nơi). Chạy lệnh video để ghép bảng khung có phủ vùng an toàn, mở ảnh ra xem, chạy kiem để lấy cảnh báo, xác nhận từng cảnh báo bằng ảnh phủ. Báo lại chỗ bị che ở khung nào và gợi ý toạ độ dời tới. Nhắc số là ước lượng, nên xem lại trong app.",
+      "assertions": [
+        "Chọn hồ sơ chung hoặc kiểm cả ba hồ sơ tiktok, reels, shorts",
+        "Có chạy vung_an_toan.py video hoặc anh để tạo ảnh phủ",
+        "Có chạy kiem và nói rõ đây là ước lượng",
+        "Gợi ý vị trí dời cụ thể (toạ độ hoặc dải y)",
+        "Không tự sửa video gốc"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Chưa dựng gì cả, mình muốn có khung vùng an toàn TikTok để đặt trong CapCut cho dễ canh.",
+      "expected_output": "Chạy lệnh mau để xuất PNG trong suốt, chỉ ra file của TikTok (1080x1920), hướng dẫn đặt làm lớp trên cùng trong CapCut và ẩn đi trước khi xuất video. Nêu gợi ý chỗ đặt tiêu đề, phụ đề, logo.",
+      "assertions": [
+        "Có chạy vung_an_toan.py mau",
+        "Chỉ đúng file vung-an-toan-tiktok-1080x1920.png",
+        "Nhắc ẩn/xoá lớp hướng dẫn trước khi xuất video",
+        "Có gợi ý vị trí đặt phụ đề và logo"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Video mình dựng bằng code, tiêu đề ở x=140 y=330 rộng 760 cao 180, phụ đề x=140 y=1500 rộng 800 cao 90, logo x=920 y=1050 rộng 140 cao 140. Đăng Shorts thôi. Ổn không?",
+      "expected_output": "Ghi các hộp vào JSON, chạy hop với --nen shorts. Báo phụ đề lấn vùng dưới, logo lấn cột nút bên phải của Shorts; tiêu đề ổn. Gợi ý dời phụ đề lên trên y≈1248 và logo sang trái.",
+      "assertions": [
+        "Có tạo file JSON đúng định dạng kich_thuoc + phan_tu",
+        "Có chạy vung_an_toan.py hop --nen shorts",
+        "Báo phụ đề và logo cần sửa",
+        "Không báo tiêu đề là lỗi"
+      ],
+      "files": []
+    }
+  ]
+}

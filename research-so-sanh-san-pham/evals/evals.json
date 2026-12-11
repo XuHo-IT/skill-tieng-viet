@@ -1,0 +1,41 @@
+{
+  "skill_name": "research-so-sanh-san-pham",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Mình đang phân vân giữa máy lọc không khí Xiaomi 4 Lite và Sharp FP-J30E, phòng ngủ 15m2, ngân sách 3 triệu, nên mua cái nào?",
+      "expected_output": "Chỉ hỏi thêm điều thật sự thiếu (hoặc không hỏi vì đã đủ). Đọc trang chính hãng và chuỗi bán lẻ công khai, ghi giá kèm ngày và nơi bán, so diện tích lọc/CADR, độ ồn, giá màng lọc thay thế, bảo hành. Lập research.json và chạy scripts/so_sanh.py. Kết luận theo nhu cầu phòng 15m2, không phán tốt nhất khi tiêu chí chia đôi. Nêu chỗ còn thiếu.",
+      "assertions": [
+        "Mỗi giá có nơi bán và ngày ghi",
+        "Có tiêu chí chi phí thay màng lọc hoặc ghi là còn thiếu",
+        "Chạy scripts/so_sanh.py hoặc ghi rõ chưa chạy",
+        "Kết luận gắn với nhu cầu phòng 15m2 và ngân sách 3 triệu",
+        "Không chèn link affiliate hay mã giảm giá"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Shop này bán serum vitamin C của hãng X giá 189k trong khi Mall bán 520k, ghi là hàng xách tay Hàn, shop mới mở 3 tuần, 5.0 sao 14 đánh giá. Có nên mua không?",
+      "expected_output": "Không khẳng định là hàng giả. Liệt kê các dấu hiệu theo references/dau-hieu-canh-bao.md: giá dưới 70% giá Mall, hàng xách tay không nhãn phụ, shop mới, ít đánh giá điểm tròn. Hướng dẫn kiểm: hỏi nhãn phụ tiếng Việt, số công bố mỹ phẩm, hạn dùng, so giá trang chính hãng. Gợi ý mua ở gian hàng chính hãng nếu muốn chắc.",
+      "assertions": [
+        "Không kết luận chắc chắn shop bán hàng giả",
+        "Nêu giá thấp bất thường so với giá Mall",
+        "Nhắc số công bố mỹ phẩm hoặc nhãn phụ tiếng Việt",
+        "Nhắc shop mới và số đánh giá ít",
+        "Đưa ra việc cụ thể nên làm trước khi mua"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "So 3 loại sữa hạt hộp 1 lít đang bán ở siêu thị giúp mình, nhà có người tiểu đường nên quan tâm đường.",
+      "expected_output": "So trên cùng 100 ml: năng lượng, đường, đạm, chất béo; giá theo 100 ml kèm nơi bán và ngày. Nhận định về đường cho người tiểu đường phải có nguồn chính thức, nhắc hỏi bác sĩ, không viết chữa trị. Trang không đọc được thì nói rõ và xin ảnh nhãn.",
+      "assertions": [
+        "So sánh theo 100 ml",
+        "Có giá theo đơn vị",
+        "Nhận định sức khoẻ có nguồn chính thức hoặc ghi chưa có nguồn",
+        "Không dùng từ chữa, trị, khỏi bệnh",
+        "Nhắc người tiểu đường nên hỏi bác sĩ"
+      ]
+    }
+  ]
+}

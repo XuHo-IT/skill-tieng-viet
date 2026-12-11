@@ -1,0 +1,76 @@
+{
+  "topic": "Nồi chiên không dầu cho nhà 2–3 người: Philips HD9200/90 hay Xiaomi Mi Smart Air Fryer 3.5L?",
+  "checked": "2026-12-11",
+  "category": "gia-dung",
+  "need": "nhà 2–3 người, ngân sách dưới 2 triệu, cần bảo hành dễ",
+  "criteria": [
+    {"name": "Dung tích", "better": "cao"},
+    {"name": "Công suất", "better": null},
+    {"name": "Điều khiển", "better": null},
+    {"name": "Dải nhiệt", "better": null}
+  ],
+  "products": [
+    {
+      "id": "A",
+      "name": "Philips HD9200/90",
+      "brand": "Philips",
+      "unit_qty": {"qty": 2.4, "unit": "lít dùng được"},
+      "origin": "Thương hiệu Hà Lan, sản xuất tại Trung Quốc (theo Điện Máy Xanh)",
+      "warranty": "24 tháng chính hãng",
+      "reg_no": null,
+      "facts": {
+        "Dung tích": [
+          {"value": "4,1 lít (tổng)", "source": "Điện Máy Xanh"},
+          {"value": "2,4 lít", "source": "FPT Shop"}
+        ],
+        "Công suất": "1.400 W",
+        "Điều khiển": "núm vặn cơ (theo bài review của FPT Shop)",
+        "Dải nhiệt": ""
+      },
+      "prices": [
+        {"shop": "FPT Shop", "official": true, "price": 1890000, "list_price": 2790000, "shipping": 0,
+         "url": "https://fptshop.com.vn/noi-chien-khong-dau/noi-chien-khong-dau-philips-hd920090-2-4-lit", "date": "2026-12-11"}
+      ],
+      "rating": [
+        {"shop": "Điện Máy Xanh", "stars": 4.9, "reviews": 218, "sold": "4,4k", "note": "trang Điện Máy Xanh ghi NGƯNG KINH DOANH, không hiện giá"},
+        {"shop": "FPT Shop", "stars": 4.9, "reviews": 9}
+      ],
+      "sources": [
+        "https://www.dienmayxanh.com/noi-chien-khong-dau/philips-hd9200-90",
+        "https://fptshop.com.vn/noi-chien-khong-dau/noi-chien-khong-dau-philips-hd920090-2-4-lit"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Xiaomi Mi Smart Air Fryer 3.5L (MAF02)",
+      "brand": "Xiaomi",
+      "unit_qty": {"qty": 3.5, "unit": "lít (chưa rõ tổng hay dùng được)"},
+      "origin": "",
+      "warranty": "12 tháng chính hãng",
+      "reg_no": null,
+      "facts": {
+        "Dung tích": "3,5 lít",
+        "Công suất": "1.500 W",
+        "Điều khiển": "màn hình + app điện thoại",
+        "Dải nhiệt": "40–200 °C"
+      },
+      "prices": [
+        {"shop": "FPT Shop", "official": true, "price": 990000, "list_price": 1429000, "shipping": 0,
+         "url": "https://fptshop.com.vn/noi-chien-khong-dau/noi-chien-khong-dau-xiaomi-mi-air-fryer-3-5-lit", "date": "2026-12-11",
+         "note": "trang ghi Sắp cháy hàng"}
+      ],
+      "rating": [
+        {"shop": "FPT Shop", "stars": 4.9, "reviews": 9, "note": "tóm tắt ghi 9 đánh giá, tab bên dưới ghi 10 đánh giá + 5 bình luận"}
+      ],
+      "sources": [
+        "https://fptshop.com.vn/noi-chien-khong-dau/noi-chien-khong-dau-xiaomi-mi-air-fryer-3-5-lit"
+      ]
+    }
+  ],
+  "claims": [],
+  "gaps": [
+    "B: trang bán không ghi nơi sản xuất",
+    "B: 3,5 lít là dung tích tổng hay dung tích dùng được — chưa có nguồn chính hãng xác nhận, nên chưa so ngang với 2,4 lít dùng được của A",
+    "Chưa đọc được trang Shopee/Lazada/TikTok Shop (trang dựng bằng JavaScript); muốn so thêm thì gửi ảnh chụp màn hình"
+  ]
+}

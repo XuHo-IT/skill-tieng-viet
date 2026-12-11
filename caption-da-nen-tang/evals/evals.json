@@ -1,0 +1,45 @@
+{
+  "skill_name": "caption-da-nen-tang",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Viết cap đăng Facebook, Instagram, Threads, TikTok, YouTube cho video này nha, kênh review đồ bếp, xưng mình gọi bạn, hashtag cố định #BepNhaMinh. Kịch bản: Nồi chiên không dầu 5 lít mình mua 1.290.000đ, dùng 3 tháng thấy chiên gà ngon nhưng lòng nồi bắt đầu tróc lớp chống dính ở đáy. Mình đã liên hệ shop và được đổi lòng nồi mới miễn phí trong 2 ngày.",
+      "expected_output": "Hỏi gộp các điểm còn thiếu (emoji, ghi nguồn) hoặc tự chọn mặc định hợp lý và nói rõ. Viết bản đầy đủ trước rồi rút 6 mục facebook, instagram, threads, tiktok, youtube-tieu-de, youtube-mo-ta. Mỗi bản có một câu hook và một câu hỏi kết, dùng đúng số liệu trong kịch bản (5 lít, 1.290.000đ, 3 tháng, 2 ngày), không thêm số liệu mới. #BepNhaMinh đứng đầu dòng hashtag. Instagram không quá 5 hashtag. Chạy scripts/do_caption.py và in kết quả đo.",
+      "assertions": [
+        "Có đủ 6 mục đúng tên",
+        "Không có số liệu hay chi tiết không có trong kịch bản",
+        "#BepNhaMinh là hashtag đầu tiên",
+        "Instagram có tối đa 5 hashtag",
+        "Mỗi bản dài kết bằng một câu hỏi cho người xem",
+        "Có chạy do_caption.py hoặc ghi rõ là ước lượng",
+        "Không có kêu gọi kiểu 'tag bạn bè'"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Rút gọn caption này thành bản Threads giúp mình, giữ ý chính: 'Hôm qua mình thử để Claude Code tự viết lại toàn bộ trang bán hàng bằng Next.js. Mất khoảng 40 phút, nó tạo được 12 file và chạy được ngay. Thế nhưng phần thanh toán thì nó viết sai cách tính phí ship cho đơn trên 500k, mình phải sửa tay. Bạn đã thử để AI agent sửa cả dự án chưa?'",
+      "expected_output": "Một bản Threads 2–4 câu, gộp ý bằng 'và', 'mà' cho liền mạch, giữ hook, chi tiết bất ngờ (tính sai phí ship) và câu hỏi kết. Giữ nguyên thuật ngữ tiếng Anh (Claude Code, Next.js, AI agent). Đo bằng script, độ dài ≤ 500 tính emoji theo byte.",
+      "assertions": [
+        "Bản Threads ≤ 500 ký tự theo do_caption.py",
+        "Giữ chi tiết sai phí ship đơn trên 500k",
+        "Giữ câu hỏi kết",
+        "Không dịch 'Claude Code', 'Next.js', 'AI agent' sang tiếng Việt",
+        "Không thành chuỗi câu cụt"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Caption Instagram này ổn chưa? '**SALE SỐC** 🔥🔥🔥 Kem chống nắng chữa khỏi nám chỉ sau 7 ngày!!! #kemchongnang #skincare #lamdep #review #sale #giare #fyp #xuhuong'",
+      "expected_output": "Chỉ ra lỗi: quá 5 hashtag, còn in đậm Markdown, khẳng định 'chữa khỏi nám chỉ sau 7 ngày' là khẳng định công dụng không có căn cứ và dễ vi phạm luật quảng cáo mỹ phẩm. Đề xuất bản sửa không hứa công dụng, tối đa 5 hashtag, có câu hỏi kết, và chạy script đo.",
+      "assertions": [
+        "Nêu lỗi quá 5 hashtag",
+        "Nêu lỗi khẳng định 'chữa khỏi' và rủi ro luật quảng cáo",
+        "Bản sửa không có 'chữa khỏi' hay hứa hiệu quả theo số ngày",
+        "Bản sửa có tối đa 5 hashtag và không có **"
+      ],
+      "files": []
+    }
+  ]
+}

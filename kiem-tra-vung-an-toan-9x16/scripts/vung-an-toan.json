@@ -1,0 +1,73 @@
+{
+  "_ghi_chu": "Toạ độ [x0, y0, x1, y1] tính trên khung thiết kế 'khung' (px), script tự co theo kích thước ảnh thật. Số kiểm ngày 11/12/2026, nguồn ghi ở từng hồ sơ (trường nguon, ngay); có thể đã cũ. Đây là ước lượng giao diện app, app đổi giao diện thường xuyên và mỗi điện thoại hiển thị khác nhau: luôn xem lại bằng chế độ xem trước của chính app trước khi đăng. Sửa số ở đây nếu bạn đo được khác.",
+  "ho_so": {
+    "tiktok": {
+      "ten": "TikTok (video dọc)",
+      "khung": [1080, 1920],
+      "nguon": "Upload-Post Safe Zone Checker (https://www.upload-post.com/tools/safe-zone-checker/): trên 240, dưới 660, trái/phải 120, cột nút 300 px từ y=840",
+      "ngay": "2026-12-11",
+      "vung_do": [
+        {"ten": "tren", "mo_ta": "Thanh tab, LIVE, tìm kiếm", "hop": [0, 0, 1080, 240]},
+        {"ten": "duoi", "mo_ta": "Tên tài khoản, caption, nhạc, thanh tiến trình", "hop": [0, 1260, 1080, 1920]},
+        {"ten": "trai", "mo_ta": "Mép bị cắt trên máy màn hình dài", "hop": [0, 0, 120, 1920]},
+        {"ten": "phai", "mo_ta": "Mép bị cắt trên máy màn hình dài", "hop": [960, 0, 1080, 1920]},
+        {"ten": "cot-nut", "mo_ta": "Cột ảnh đại diện, tim, bình luận, lưu, chia sẻ", "hop": [780, 840, 1080, 1260]}
+      ]
+    },
+    "reels": {
+      "ten": "Instagram / Facebook Reels",
+      "khung": [1080, 1920],
+      "nguon": "Upload-Post Safe Zone Checker: trên 269, dưới 672, trái/phải 65. Cột nút lấy theo bố cục đo tay trên điện thoại năm 2026 (x từ 880, y 800–1760)",
+      "ngay": "2026-12-11",
+      "vung_do": [
+        {"ten": "tren", "mo_ta": "Chữ Reels, camera, nút quay lại", "hop": [0, 0, 1080, 269]},
+        {"ten": "duoi", "mo_ta": "Tên tài khoản, caption, âm thanh", "hop": [0, 1248, 1080, 1920]},
+        {"ten": "trai", "mo_ta": "Mép", "hop": [0, 0, 65, 1920]},
+        {"ten": "phai", "mo_ta": "Mép", "hop": [1015, 0, 1080, 1920]},
+        {"ten": "cot-nut", "mo_ta": "Tim, bình luận, chia sẻ, lưu", "hop": [880, 800, 1080, 1248]}
+      ]
+    },
+    "shorts": {
+      "ten": "YouTube Shorts",
+      "khung": [1080, 1920],
+      "nguon": "Upload-Post Safe Zone Checker: trên 288, dưới 672, trái 48, phải 192",
+      "ngay": "2026-12-11",
+      "vung_do": [
+        {"ten": "tren", "mo_ta": "Tìm kiếm, menu", "hop": [0, 0, 1080, 288]},
+        {"ten": "duoi", "mo_ta": "Tiêu đề, kênh, nút Đăng ký, âm thanh", "hop": [0, 1248, 1080, 1920]},
+        {"ten": "trai", "mo_ta": "Mép", "hop": [0, 0, 48, 1920]},
+        {"ten": "phai", "mo_ta": "Cột thích, không thích, bình luận, chia sẻ, remix", "hop": [888, 0, 1080, 1920]}
+      ]
+    },
+    "do-tay": {
+      "ten": "Bố cục đo tay 9:16 (thận trọng cho mọi app)",
+      "khung": [1080, 1920],
+      "nguon": "Đo tay trên ảnh chụp màn hình TikTok, Reels, Shorts, Threads trên điện thoại năm 2026 (quy trình làm kênh của MMOwithAI); khớp với vùng 'phổ thông' 900x1400 ở giữa khung của AdaptlyPost (https://adaptlypost.com/en/blog/social-media-safe-zones-2026-complete-guide)",
+      "ngay": "2026-12-11",
+      "vung_do": [
+        {"ten": "tren", "mo_ta": "Thanh trạng thái, tab", "hop": [0, 0, 1080, 260]},
+        {"ten": "duoi", "mo_ta": "Caption, tên tài khoản", "hop": [0, 1440, 1080, 1920]},
+        {"ten": "trai", "mo_ta": "Mép bị cắt", "hop": [0, 0, 100, 1920]},
+        {"ten": "phai", "mo_ta": "Mép bị cắt", "hop": [980, 0, 1080, 1920]},
+        {"ten": "cot-nut", "mo_ta": "Cột nút tương tác", "hop": [880, 800, 1080, 1760]}
+      ]
+    },
+    "the-4x5": {
+      "ten": "Ảnh/thẻ 4:5 (bài ảnh Facebook, Instagram, Threads, TikTok chế độ ảnh)",
+      "khung": [1080, 1350],
+      "nguon": "Đo tay trên bài ảnh 1080x1350 năm 2026 (quy trình làm kênh của MMOwithAI): lề 100 px, đáy 200 px, caption và nút của TikTok chế độ ảnh phủ góc dưới phải từ y=555",
+      "ngay": "2026-12-11",
+      "vung_do": [
+        {"ten": "tren", "mo_ta": "Mép trên", "hop": [0, 0, 1080, 100]},
+        {"ten": "duoi", "mo_ta": "Chấm trang, caption", "hop": [0, 1150, 1080, 1350]},
+        {"ten": "trai", "mo_ta": "Mép", "hop": [0, 0, 100, 1350]},
+        {"ten": "phai", "mo_ta": "Mép", "hop": [980, 0, 1080, 1350]},
+        {"ten": "cot-nut", "mo_ta": "Nút của TikTok chế độ ảnh", "hop": [880, 555, 1080, 1350]}
+      ]
+    },
+    "chung": {
+      "ten": "Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay)",
+      "gop": ["tiktok", "reels", "shorts", "do-tay"]
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+ "posts": [
+  {
+   "id": "V01",
+   "title": "Gà kho gừng nồi cơm điện",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "at_local": "2026-12-14T09:15+07:00",
+   "at_utc": "2026-12-14T02:15:00Z",
+   "slot": "đăng ngay"
+  },
+  {
+   "id": "V06",
+   "title": "Khử mùi tanh cá không cần rượu",
+   "kind": "meo",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-14T11:55+07:00",
+   "at_utc": "2026-12-14T04:55:00Z",
+   "slot": "~12h"
+  },
+  {
+   "id": "V16",
+   "title": "Canh bí đỏ thịt bằm",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-14T20:44+07:00",
+   "at_utc": "2026-12-14T13:44:00Z",
+   "slot": "~21h"
+  },
+  {
+   "id": "V02",
+   "title": "100 nghìn đủ 3 món cho 3 người",
+   "kind": "di-cho",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-15T12:16+07:00",
+   "at_utc": "2026-12-15T05:16:00Z",
+   "slot": "~12h"
+  },
+  {
+   "id": "V08",
+   "title": "Trứng chiên thịt bằm mềm xốp",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-15T17:38+07:00",
+   "at_utc": "2026-12-15T10:38:00Z",
+   "slot": "~18h"
+  },
+  {
+   "id": "V15",
+   "title": "Bò xào bông cải",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "at_local": "2026-12-15T20:39+07:00",
+   "at_utc": "2026-12-15T13:39:00Z",
+   "slot": "~21h"
+  },
+  {
+   "id": "V03",
+   "title": "Rau muống xào không thâm",
+   "kind": "meo",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-16T12:09+07:00",
+   "at_utc": "2026-12-16T05:09:00Z",
+   "slot": "~12h"
+  },
+  {
+   "id": "V09",
+   "title": "Bảo quản rau 5 ngày vẫn tươi",
+   "kind": "meo",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-16T20:41+07:00",
+   "at_utc": "2026-12-16T13:41:00Z",
+   "slot": "~21h"
+  },
+  {
+   "id": "V04",
+   "title": "Canh chua cá lóc không cần me tươi",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-17T11:58+07:00",
+   "at_utc": "2026-12-17T04:58:00Z",
+   "slot": "~12h"
+  },
+  {
+   "id": "V10",
+   "title": "Cá kho tộ nồi đất",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-17T21:12+07:00",
+   "at_utc": "2026-12-17T14:12:00Z",
+   "slot": "~21h"
+  },
+  {
+   "id": "V05",
+   "title": "Thịt rang cháy cạnh 20 phút",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "at_local": "2026-12-18T11:38+07:00",
+   "at_utc": "2026-12-18T04:38:00Z",
+   "slot": "~12h"
+  },
+  {
+   "id": "V12",
+   "title": "Đậu hũ sốt cà 15 phút",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-18T21:07+07:00",
+   "at_utc": "2026-12-18T14:07:00Z",
+   "slot": "~21h"
+  },
+  {
+   "id": "V07",
+   "title": "Đi chợ cuối tuần: 150 nghìn cho 2 ngày",
+   "kind": "di-cho",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-19T07:40+07:00",
+   "at_utc": "2026-12-19T00:40:00Z",
+   "slot": "giờ cố định"
+  },
+  {
+   "id": "V11",
+   "title": "Sườn ram mặn ngọt",
+   "kind": "mon-chinh",
+   "channels": [
+    "tiktok",
+    "youtube",
+    "facebook"
+   ],
+   "at_local": "2026-12-19T20:48+07:00",
+   "at_utc": "2026-12-19T13:48:00Z",
+   "slot": "~21h"
+  },
+  {
+   "id": "V14",
+   "title": "Đi chợ 80 nghìn ăn chay 1 ngày",
+   "kind": "di-cho",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-20T11:37+07:00",
+   "at_utc": "2026-12-20T04:37:00Z",
+   "slot": "~12h"
+  },
+  {
+   "id": "V13",
+   "title": "Mẹo nấu cơm không bị nhão",
+   "kind": "meo",
+   "channels": [
+    "tiktok",
+    "youtube"
+   ],
+   "at_local": "2026-12-20T20:40+07:00",
+   "at_utc": "2026-12-20T13:40:00Z",
+   "slot": "~21h"
+  }
+ ],
+ "warnings": [
+  "V06: 'Khử mùi tanh cá không cần rượu' gần giống bài đã làm 'Khử mùi tanh cá không cần rượu'."
+ ]
+}

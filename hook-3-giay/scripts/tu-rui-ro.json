@@ -1,0 +1,14 @@
+{
+  "_ghi_chu": "Danh sách soát nhanh cho cham_hook.py, chỉ để tham khảo, không phải tư vấn pháp lý (tổng hợp 11/12/2026, có thể đã cũ). Giải thích và cách nói thay: references/tu-cam-va-rui-ro.md. Mỗi mục là cụm từ viết thường, so khớp theo cụm (không phân biệt hoa thường).",
+  "rui_ro_luat": {
+    "chung": ["số 1", "số một", "duy nhất", "tốt nhất", "rẻ nhất", "đẹp nhất", "uy tín nhất", "hiệu quả nhất", "100%", "cam kết hiệu quả", "đảm bảo hiệu quả", "bảo đảm 100%", "đảm bảo", "cam kết 100%"],
+    "y_te": ["chữa", "chữa khỏi", "điều trị", "trị dứt", "khỏi bệnh", "khỏi hẳn", "đặc trị", "thần dược", "thay thế thuốc", "khỏi hoàn toàn", "bác sĩ khuyên dùng", "giảm cân cấp tốc"],
+    "my_pham": ["trị mụn", "trị nám", "hết nám", "trị thâm", "tái tạo da", "trắng bật tông", "vĩnh viễn", "không đau", "không sưng"],
+    "tai_chinh": ["lãi chắc", "lãi cam kết", "cam kết lãi", "không rủi ro", "chắc chắn lãi", "x2 tài khoản", "làm giàu nhanh", "thu nhập thụ động", "lợi nhuận đảm bảo", "phải mua ngay"],
+    "bat_dong_san": ["cam kết sinh lời", "cam kết lợi nhuận", "chắc chắn tăng giá", "sổ hồng trao tay", "lợi nhuận tối thiểu"],
+    "giao_duc": ["đảm bảo đỗ", "cam kết đầu ra", "chắc chắn đỗ", "nói như người bản xứ"]
+  },
+  "giat_tit": ["sốc", "chấn động", "không thể tin", "bạn sẽ không tin", "xem đến cuối", "đừng lướt", "99%", "1% người", "ai cũng phải", "bí mật mà", "cực kỳ", "siêu đỉnh", "đỉnh cao", "khủng khiếp", "kinh hoàng"],
+  "ngoai_le": ["sửa chữa", "chữa cháy", "chữa lửa", "chữa thẹn", "chữa ngượng", "chữa lỗi", "điều trị viên"],
+  "tu_trong_nghia": ["điều này", "thứ này", "cái này", "điều đó", "một thứ", "mẹo hay", "bí quyết"]
+}

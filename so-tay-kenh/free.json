@@ -1,0 +1,16 @@
+{
+  "slug": "so-tay-kenh",
+  "title": "Sổ tay kênh: định vị, trụ nội dung, giọng, luật đã chốt",
+  "summary": "Skill giúp AI lập sổ tay cho một kênh TikTok, YouTube, Facebook: hỏi chủ kênh một lượt rồi viết file SO-TAY-KENH.md gồm định vị, khán giả, giọng và xưng hô, nhận diện, 3–5 trụ nội dung, định dạng video, nhịp đăng, quy tắc từng nền tảng, chủ đề cấm và lưu ý luật quảng cáo theo ngành, checklist trước khi đăng. Mỗi quyết định của chủ kênh thành một dòng có ngày, luật mới thắng luật cũ. Script soát sổ: thiếu mục, còn chỗ điền, luật không ngày, lộ key. Kèm mẫu trống và ví dụ một kênh nấu ăn hư cấu. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "so-tay-kenh",
+    "dinh-vi-kenh",
+    "noi-dung",
+    "tiktok",
+    "quy-trinh",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

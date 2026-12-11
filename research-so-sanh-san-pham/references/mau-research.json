@@ -1,0 +1,69 @@
+{
+  "topic": "Kem chống nắng cho da dầu, tuýp 50ml: C hay D?",
+  "checked": "2026-12-11",
+  "category": "my-pham",
+  "need": "da dầu, đi làm văn phòng, dưới 400.000₫",
+  "sample": "DỮ LIỆU VÍ DỤ ĐỂ MINH HOẠ ĐỊNH DẠNG. Tên sản phẩm, shop và giá đều hư cấu, không phải giá thật.",
+  "criteria": [
+    {"name": "Chỉ số chống nắng", "better": null},
+    {"name": "Dung tích", "better": "cao"},
+    {"name": "Loại da hãng ghi", "better": null},
+    "Hoạt chất chính"
+  ],
+  "products": [
+    {
+      "id": "C",
+      "name": "Kem chống nắng C (ví dụ)",
+      "brand": "Hãng C",
+      "unit_qty": {"qty": 50, "unit": "ml"},
+      "origin": "Hàn Quốc",
+      "warranty": null,
+      "reg_no": "số công bố mỹ phẩm: (điền từ nhãn phụ / cổng tra cứu)",
+      "facts": {
+        "Chỉ số chống nắng": "SPF50+ PA++++",
+        "Dung tích": "50 ml",
+        "Loại da hãng ghi": "da dầu, da hỗn hợp",
+        "Hoạt chất chính": "(chép từ bảng thành phần trên trang hãng)"
+      },
+      "prices": [
+        {"shop": "Trang chính hãng C", "official": true, "price": 365000, "list_price": 365000, "shipping": 0, "url": "https://…", "date": "2026-12-11"},
+        {"shop": "Chuỗi mỹ phẩm X", "official": true, "price": 339000, "list_price": 365000, "shipping": 0, "url": "https://…", "date": "2026-12-10"},
+        {"shop": "Mall trên sàn Y", "official": true, "price": 329000, "list_price": 450000, "shipping": 15000, "url": "https://…", "date": "2026-12-11"},
+        {"shop": "Shop cá nhân trên sàn Y", "official": false, "price": 159000, "list_price": 450000, "shipping": 20000, "url": "https://…", "date": "2026-12-11",
+         "note": "hàng xách tay, không có tem nhập khẩu"}
+      ],
+      "rating": [
+        {"shop": "Mall trên sàn Y", "stars": 4.8, "reviews": 2310, "sold": "10k+"},
+        {"shop": "Shop cá nhân trên sàn Y", "stars": 5.0, "reviews": 12, "note": "shop mở 2 tuần; nhiều đánh giá 5 sao một câu giống nhau"}
+      ],
+      "sources": ["https://… (trang hãng)", "https://… (chuỗi X)"]
+    },
+    {
+      "id": "D",
+      "name": "Kem chống nắng D (ví dụ)",
+      "brand": "Hãng D",
+      "unit_qty": {"qty": 40, "unit": "ml"},
+      "origin": "Nhật Bản",
+      "warranty": null,
+      "reg_no": null,
+      "facts": {
+        "Chỉ số chống nắng": "SPF50+ PA++++",
+        "Dung tích": "40 ml",
+        "Loại da hãng ghi": "mọi loại da",
+        "Hoạt chất chính": "(chép từ bảng thành phần trên trang hãng)"
+      },
+      "prices": [
+        {"shop": "Chuỗi mỹ phẩm X", "official": true, "price": 289000, "list_price": 320000, "shipping": 0, "url": "https://…", "date": "2026-11-15"},
+        {"shop": "Mall trên sàn Z", "official": true, "price": 275000, "list_price": 320000, "shipping": 0, "url": "https://…", "date": "2026-12-11"}
+      ],
+      "rating": [
+        {"shop": "Mall trên sàn Z", "stars": 4.7, "reviews": 860}
+      ],
+      "sources": ["https://… (trang hãng)"]
+    }
+  ],
+  "claims": [
+    {"text": "Kem chống nắng cần thoa lại sau khoảng 2 giờ khi ở ngoài trời", "source": "(link hướng dẫn của cơ quan y tế / hội da liễu bạn đã đọc)"}
+  ],
+  "gaps": []
+}

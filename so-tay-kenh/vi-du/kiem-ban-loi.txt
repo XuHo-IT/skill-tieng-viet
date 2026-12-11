@@ -1,0 +1,10 @@
+Soát loi.md: 3 lỗi, 6 nhắc
+  LỖI  Thiếu mục 11 (tiêu đề cần có chữ 'diem lech').
+  LỖI  Dòng 97: luật đã chốt không có ngày ở cột đầu (hôm qua).
+  LỖI  Dòng 68: giống API key / secret. Xoá khỏi sổ, để trong file .env / trình quản lý mật khẩu.
+  NHẮC Dòng 20: không thấy `nhan-dien/README.md` (tính từ so-tay-kenh/).
+  NHẮC Dòng 44: không thấy `chu-de/kho-chu-de.md` (tính từ so-tay-kenh/).
+  NHẮC Dòng 44: không thấy `chu-de/da-lam.json` (tính từ so-tay-kenh/).
+  NHẮC Dòng 76: không thấy `ngay/` (tính từ so-tay-kenh/).
+  NHẮC Dòng 77: không thấy `nhan-dien/` (tính từ so-tay-kenh/).
+  NHẮC Dòng 94: không thấy `SO-TAY-KENH.md` (tính từ so-tay-kenh/).

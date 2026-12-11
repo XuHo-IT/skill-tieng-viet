@@ -1,0 +1,24 @@
+Tốc độ đọc giả định: 4.0 âm tiết/giây (3 giây ≈ 12 âm tiết)
+
+ #  Âm tiết  Giây  3s Cụ thể Tò mò Đúng người  Đo /8  Hook
+----------------------------------------------------------------------------------------------------
+ 1       11   2.8   2      2     2          0      6  Tách họ tên 300 dòng chỉ bằng Ctrl + E
+ 2        7   1.8   2      1     2          0      5  Đừng tách họ tên bằng tay nữa
+ 3       13   3.2   1      0     2          2      5  Dân văn phòng mà còn gõ tay họ tên thì xem cái này
+ 4        8   2.0   2      2     2          0      6  300 dòng, chưa tới 1 giây
+ 5       13   3.2   1      2     2          0      5  Mình thử tách 300 tên bằng tay, mất 25 phút
+ 6       10   2.5   2      1     2          1      6  Vì sao Excel tự đoán được bạn định gõ gì?
+ 7        9   2.2   2      2     2          0      6  Hàm phức tạp? Không cần, chỉ một phím tắt
+ 8       10   2.5   2      2     2          0      6  Gõ tay và Ctrl + E, chênh nhau 25 phút
+ 9        9   2.2   2      2     0          2      6  3 phím tắt Excel dân văn phòng nên biết
+10       12   3.0   2      2     2          2      8  Sếp cần file trong 5 phút, mà còn 300 dòng
+11       18   4.5   0      2     1          1      4  Xin chào mọi người, hôm nay mình sẽ chia sẻ với các bạn một mẹo Excel rất hay
+12       22   5.5   0      2     2          0      2  Bí mật Excel chấn động mà 99% người không biết, đảm bảo 100% hiệu quả [LUẬT?]
+
+  #3: từ trống nghĩa: cái này
+  #11: mở bằng lời chào/giới thiệu: mất giây đầu
+  #12: LUẬT: 100% (chung), đảm bảo (chung)
+  #12: giật tít: chấn động, 99%
+
+Đây là điểm đo tự động (luật đơn giản), không phải điểm cuối. Còn 3 tiêu chí phải tự chấm bằng nội dung video:
+Rõ, Giữ lời, Khớp hình (0–2 mỗi cái). Hook có [LUẬT?] phải xét lại theo references/tu-cam-va-rui-ro.md.

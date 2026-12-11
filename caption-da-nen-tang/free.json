@@ -1,0 +1,16 @@
+{
+  "slug": "caption-da-nen-tang",
+  "title": "Caption đa nền tảng: Facebook, Instagram, Threads, TikTok, YouTube",
+  "summary": "Skill giúp AI viết caption, tiêu đề và hashtag tiếng Việt cho năm nền tảng từ một video, kịch bản hay bản nháp. AI hỏi gộp một lần về giọng kênh, viết bản đầy đủ có một câu hook và một câu hỏi kết, câu nối liền mạch, ít tính từ, không bịa chi tiết, rồi rút bản riêng cho từng nền tảng. Script đo độ dài và số hashtag theo giới hạn mới: Instagram tối đa 5 hashtag, Threads 500 ký tự tính emoji theo byte, tiêu đề YouTube 100 ký tự. Không tự đăng bài. Dành cho người làm video ngắn, chủ shop. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "caption",
+    "mang-xa-hoi",
+    "hashtag",
+    "video-ngan",
+    "viet-lach",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

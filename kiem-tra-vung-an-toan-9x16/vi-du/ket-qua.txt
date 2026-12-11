@@ -1,0 +1,87 @@
+$ python scripts/vung_an_toan.py kiem vi-du/tot.jpg
+Kiểm tra TỰ ĐỘNG theo mật độ cạnh (ước lượng): vùng đỏ có nhiều nét sắc thường là chữ, logo, mặt người.
+Nền nhiều chi tiết (lá cây, vải hoa) cũng có thể bị báo. Mở ảnh phủ (lệnh `anh`/`video`) để xác nhận bằng mắt.
+
+Ảnh: OK
+
+Không thấy chi tiết đáng ngờ trong vùng bị che.
+(mã thoát 0)
+
+$ python scripts/vung_an_toan.py kiem vi-du/xau.jpg --nen chung
+Kiểm tra TỰ ĐỘNG theo mật độ cạnh (ước lượng): vùng đỏ có nhiều nét sắc thường là chữ, logo, mặt người.
+Nền nhiều chi tiết (lá cây, vải hoa) cũng có thể bị báo. Mở ảnh phủ (lệnh `anh`/`video`) để xác nhận bằng mắt.
+
+Ảnh: 17 cảnh báo
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng tren (tiktok) (Thanh tab, LIVE, tìm kiếm): ô quanh x=40, y=40 có mật độ nét 25%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng duoi (tiktok) (Tên tài khoản, caption, nhạc, thanh tiến trình): ô quanh x=40, y=790 có mật độ nét 15%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng trai (tiktok) (Mép bị cắt trên máy màn hình dài): ô quanh x=40, y=40 có mật độ nét 27%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng phai (tiktok) (Mép bị cắt trên máy màn hình dài): ô quanh x=520, y=560 có mật độ nét 12%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng cot-nut (tiktok) (Cột ảnh đại diện, tim, bình luận, lưu, chia sẻ): ô quanh x=470, y=500 có mật độ nét 20%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng tren (reels) (Chữ Reels, camera, nút quay lại): ô quanh x=40, y=40 có mật độ nét 25%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng duoi (reels) (Tên tài khoản, caption, âm thanh): ô quanh x=120, y=824 có mật độ nét 12%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng phai (reels) (Mép): ô quanh x=508, y=560 có mật độ nét 10%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng cot-nut (reels) (Tim, bình luận, chia sẻ, lưu): ô quanh x=520, y=560 có mật độ nét 12%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng tren (shorts) (Tìm kiếm, menu): ô quanh x=40, y=40 có mật độ nét 25%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng duoi (shorts) (Tiêu đề, kênh, nút Đăng ký, âm thanh): ô quanh x=120, y=824 có mật độ nét 12%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng phai (shorts) (Cột thích, không thích, bình luận, chia sẻ, remix): ô quanh x=524, y=560 có mật độ nét 14%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng tren (do-tay) (Thanh trạng thái, tab): ô quanh x=40, y=40 có mật độ nét 25%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng duoi (do-tay) (Caption, tên tài khoản): ô quanh x=120, y=800 có mật độ nét 21%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng trai (do-tay) (Mép bị cắt): ô quanh x=40, y=40 có mật độ nét 25%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng phai (do-tay) (Mép bị cắt): ô quanh x=490, y=520 có mật độ nét 10%
+  - Chung 9:16 (gộp chặt nhất: TikTok + Reels + Shorts + đo tay) · vùng cot-nut (do-tay) (Cột nút tương tác): ô quanh x=520, y=560 có mật độ nét 12%
+
+Tổng: 17 cảnh báo.
+(mã thoát 1)
+
+$ python scripts/vung_an_toan.py kiem vi-du/the-4x5.jpg
+Kiểm tra TỰ ĐỘNG theo mật độ cạnh (ước lượng): vùng đỏ có nhiều nét sắc thường là chữ, logo, mặt người.
+Nền nhiều chi tiết (lá cây, vải hoa) cũng có thể bị báo. Mở ảnh phủ (lệnh `anh`/`video`) để xác nhận bằng mắt.
+
+Ảnh: 2 cảnh báo
+  - Ảnh/thẻ 4:5 (bài ảnh Facebook, Instagram, Threads, TikTok chế độ ảnh) · vùng phai (Mép): ô quanh x=490, y=364 có mật độ nét 19%
+  - Ảnh/thẻ 4:5 (bài ảnh Facebook, Instagram, Threads, TikTok chế độ ảnh) · vùng cot-nut (Nút của TikTok chế độ ảnh): ô quanh x=496, y=362 có mật độ nét 24%
+
+Tổng: 2 cảnh báo.
+(mã thoát 1)
+
+$ python scripts/vung_an_toan.py kiem vi-du/mau.mp4 --so-khung 2 --nen tiktok
+Kiểm tra TỰ ĐỘNG theo mật độ cạnh (ước lượng): vùng đỏ có nhiều nét sắc thường là chữ, logo, mặt người.
+Nền nhiều chi tiết (lá cây, vải hoa) cũng có thể bị báo. Mở ảnh phủ (lệnh `anh`/`video`) để xác nhận bằng mắt.
+
+Khung 1.5s: OK
+Khung 4.5s: 5 cảnh báo
+  - TikTok (video dọc) · vùng tren (Thanh tab, LIVE, tìm kiếm): ô quanh x=238, y=80 có mật độ nét 19%
+  - TikTok (video dọc) · vùng duoi (Tên tài khoản, caption, nhạc, thanh tiến trình): ô quanh x=398, y=1578 có mật độ nét 11%
+  - TikTok (video dọc) · vùng trai (Mép bị cắt trên máy màn hình dài): ô quanh x=80, y=80 có mật độ nét 15%
+  - TikTok (video dọc) · vùng phai (Mép bị cắt trên máy màn hình dài): ô quanh x=960, y=1034 có mật độ nét 12%
+  - TikTok (video dọc) · vùng cot-nut (Cột ảnh đại diện, tim, bình luận, lưu, chia sẻ): ô quanh x=939, y=999 có mật độ nét 21%
+
+Tổng: 5 cảnh báo.
+(mã thoát 1)
+
+$ python scripts/vung_an_toan.py hop vi-du/hop.json
+## TikTok (video dọc)
+  OK   tieu-de
+  SỬA  phu-de: lấn vùng duoi 100%
+  SỬA  logo: lấn vùng phai 62%, cot-nut 100%
+  OK   mat-nguoi
+## Instagram / Facebook Reels
+  OK   tieu-de
+  SỬA  phu-de: lấn vùng duoi 100%
+  SỬA  logo: lấn vùng phai 28%, cot-nut 100%
+  OK   mat-nguoi
+## YouTube Shorts
+  SỬA  tieu-de: lấn vùng phai 2%
+  SỬA  phu-de: lấn vùng duoi 100%, phai 6%
+  SỬA  logo: lấn vùng phai 100%
+  OK   mat-nguoi
+## Bố cục đo tay 9:16 (thận trọng cho mọi app)
+  OK   tieu-de
+  SỬA  phu-de: lấn vùng cot-nut 8%
+  SỬA  logo: lấn vùng phai 50%, cot-nut 100%
+  OK   mat-nguoi
+(mã thoát 1)
+
+$ python scripts/vung_an_toan.py kiem khong-co.jpg
+LỖI: không thấy file khong-co.jpg
+(mã thoát 2)

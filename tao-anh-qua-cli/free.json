@@ -1,0 +1,16 @@
+{
+  "slug": "tao-anh-qua-cli",
+  "title": "Tạo ảnh bằng Codex, Antigravity bạn đã có, không cần API key",
+  "summary": "Skill giúp AI tạo ảnh cho bài đăng, carousel, thumbnail bằng CLI chính thức bạn đã đăng nhập: Codex của gói ChatGPT và Antigravity CLI của gói Google, tự chuyển sang bên kia khi một bên lỗi hoặc hết lượt. Chữ tiếng Việt trong ảnh được yêu cầu đúng từng dấu rồi soát lại, bộ nhiều ảnh giữ cùng phong cách, có ảnh tham chiếu sản phẩm và cắt đúng kích thước. Xem trước prompt không tốn lượt, xuất bảng prompt để dán tay khi hết lượt. Không đọc token, không vẽ người thật hay logo thật. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "tao-anh",
+    "codex",
+    "carousel",
+    "thumbnail",
+    "mang-xa-hoi",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

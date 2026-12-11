@@ -1,0 +1,31 @@
+{
+  "_huong_dan": "Mỗi phần tử trong 'bai' là một bài. 'media' tính từ thư mục chứa file plan. 'luc' là giờ Việt Nam 'YYYY-MM-DD HH:MM' hoặc 'ngay'. 'loai': 'short' cho video ngắn (Reels/Shorts), 'post' cho bài thường. channel_id lấy bằng `python scripts/pdk.py kenh` — các số 101–105 dưới đây chỉ là ví dụ. 'options' đúng tên trường của từng nền tảng (references/luat-nen-tang.md). 'thoi_luong_giay' và 'co_tieng' không bắt buộc: script tự đo thời lượng nếu có ffprobe.",
+  "bai": [
+    {
+      "ten": "video-meo-bep",
+      "mo_ta": "Mẹo giữ rau tươi — TikTok/YouTube/Facebook/Threads",
+      "loai": "short",
+      "media": ["video-meo-bep.mp4"],
+      "luc": "2026-12-20 20:15",
+      "co_tieng": true,
+      "kenh": [
+        {"nen_tang": "tiktok", "channel_id": 101, "options": {"title": "Giữ rau tươi 5 ngày #meobep #fyp", "privacy_level": "PUBLIC_TO_EVERYONE"}},
+        {"nen_tang": "youtube", "channel_id": 102, "options": {"title": "Giữ rau tươi 5 ngày bằng khăn giấy", "description": "Mẹo bếp mỗi ngày. #Shorts", "privacy_status": "public", "category_id": "26"}},
+        {"nen_tang": "facebook", "channel_id": 103, "options": {"caption": "Bản đầy đủ cho Facebook. Bạn đã thử chưa?"}, "first_comments": ["Bạn hay giữ rau trong ngăn nào của tủ lạnh?"]},
+        {"nen_tang": "threads", "channel_id": 104, "options": {"text": "Giữ rau tươi 5 ngày chỉ bằng khăn giấy và hộp kín. Bạn đã thử chưa?"}}
+      ]
+    },
+    {
+      "ten": "anh-3-meo",
+      "mo_ta": "Carousel 3 mẹo — TikTok ảnh + Instagram + Threads",
+      "loai": "post",
+      "media": ["01.jpg", "02.jpg", "03.jpg"],
+      "luc": "2026-12-21 12:10",
+      "kenh": [
+        {"nen_tang": "tiktok", "channel_id": 101, "options": {"title": "3 mẹo giữ rau tươi", "description": "Bản đầy đủ kèm hashtag #meobep #fyp", "privacy_level": "PUBLIC_TO_EVERYONE", "auto_add_music": true}},
+        {"nen_tang": "instagram", "channel_id": 105, "options": {"caption": "Ba mẹo giữ rau tươi lâu. Bạn hay dùng mẹo nào? #meobep #rau #nauan"}},
+        {"nen_tang": "threads", "channel_id": 104, "options": {"text": "Ba mẹo giữ rau tươi lâu, mẹo thứ ba ít ai làm.", "topic_tag": "Mẹo bếp"}}
+      ]
+    }
+  ]
+}

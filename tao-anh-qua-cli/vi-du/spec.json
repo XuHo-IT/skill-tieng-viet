@@ -1,0 +1,12 @@
+{
+  "style": "Social media carousel slide for a Vietnamese home-cooking page. Style: warm editorial flat illustration, cream background, terracotta and olive accents, soft paper texture, clean uncluttered layout. Typography: large bold dark-brown sans-serif title, smaller grey subtitle below, small slide counter top-right. The same design system on every slide.",
+  "aspect": "4:5",
+  "size": "1080x1350",
+  "engine": "auto",
+  "thu_tu": "agy,codex",
+  "slides": [
+    {"out": "01.jpg", "prompt": "Cover slide. Visual in the middle: a steaming clay pot of braised fish on a wooden table, fresh chili and spring onion around it.", "text": ["Cá kho tộ đúng vị", "3 bước không tanh", "1/3"]},
+    {"out": "02.jpg", "prompt": "Visual in the middle: hands rubbing fish pieces with coarse salt and lime slices in a bowl.", "text": ["Bước 1: Khử tanh", "Muối hột và chanh", "2/3"]},
+    {"out": "03.jpg", "prompt": "Visual in the middle: caramel sauce bubbling in a small pan, amber colour.", "text": ["Bước 2: Thắng nước màu", "Lửa nhỏ, đều tay", "3/3"]}
+  ]
+}

@@ -78,8 +78,13 @@ async function checkSkills() {
   for (const d of dirs) {
     const meta = JSON.parse(readFileSync(join(ROOT, d.name, 'free.json'), 'utf8'));
     const m = /^https:\/\/github\.com\/([^/]+)\/([^/]+)\/tree\/([0-9a-f]{7,40})\/(.+)$/.exec(meta.sourceUrl ?? '');
+    if (!m && !meta.sourceUrl && meta.author === 'MMOwithAI') {
+      // Skill MMOwithAI tự viết: không có bản gốc để so.
+      rows.push({ skill: d.name, title: meta.title, note: 'MMOwithAI tự viết, không có bản gốc để theo dõi' });
+      continue;
+    }
     if (!m) {
-      rows.push({ skill: d.name, note: 'free.json thiếu sourceUrl dạng .../tree/<commit>/<path>' });
+      rows.push({ skill: d.name, title: meta.title, note: 'free.json thiếu sourceUrl dạng .../tree/<commit>/<path>' });
       continue;
     }
     const [, owner, repo, pinned, path] = m;

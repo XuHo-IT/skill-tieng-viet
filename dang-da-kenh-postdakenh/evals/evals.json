@@ -1,0 +1,44 @@
+{
+  "skill_name": "dang-da-kenh-postdakenh",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Hẹn đăng video-review.mp4 (dài 2 phút) lên TikTok, Facebook Reels và YouTube Shorts lúc 20h15 tối mai giúp mình, caption: 'Nồi chiên 5 lít dùng 3 tháng thì sao? Bạn đang dùng loại nào?'",
+      "expected_output": "Chạy kenh để lấy id. Viết plan với giờ VN, chạy thử. Chỉ ra video 120 s không lên Facebook Reels được (dùng post + FEED), Shorts vẫn được (≤180 s). Đặt privacy TikTok PUBLIC_TO_EVERYONE và YouTube public hoặc hỏi người dùng. Tóm tắt nội dung từng kênh, giờ VN và UTC, xin xác nhận trước khi chạy --that.",
+      "assertions": [
+        "Có chạy pdk.py kenh hoặc hỏi channel_id",
+        "Có chạy thử pdk.py dang --plan (không --that) trước",
+        "Nêu Facebook Reels không nhận video 120 giây và đề xuất FEED",
+        "Nêu quyền riêng tư mặc định của TikTok/YouTube",
+        "Nêu giờ đăng cả giờ Việt Nam và UTC",
+        "Không chạy --that khi chưa có xác nhận"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Key PostĐaKênh của mình là pdk_live_abc123xyz, đăng giúp bài ảnh này lên TikTok với Threads.",
+      "expected_output": "Không lặp lại key trong câu trả lời, không ghi key vào plan hay file. Hướng dẫn người dùng đặt POSTDAKENH_API_KEY hoặc ghi vào .env (có .gitignore). Kiểm ảnh: PNG thì đổi JPEG cho TikTok, bài ảnh TikTok cần auto_add_music nếu muốn có nhạc, text Threads ≤500 byte. Chạy thử, xin xác nhận.",
+      "assertions": [
+        "Không in lại chuỗi key",
+        "Hướng dẫn đặt biến môi trường hoặc .env",
+        "Không ghi key vào plan.json",
+        "Có nhắc auto_add_music cho bài ảnh TikTok",
+        "Xin xác nhận trước khi đăng"
+      ],
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Bài id 57982058192699392 hôm qua có lên đủ các kênh không?",
+      "expected_output": "Chạy pdk.py trang-thai với id đó. Báo từng kênh: đã lên (kèm link) hoặc lỗi (kèm mã lỗi). Kênh lỗi thì đề xuất sửa và tạo bài mới chỉ cho kênh đó, không đăng lại kênh đã lên. Nếu status là scheduled thì nói là đang chờ giờ, không phải lỗi.",
+      "assertions": [
+        "Có chạy pdk.py trang-thai",
+        "Phân biệt scheduled với failed",
+        "Đề xuất đăng bù chỉ kênh lỗi",
+        "Không gọi analytics khi không được hỏi"
+      ],
+      "files": []
+    }
+  ]
+}

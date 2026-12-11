@@ -1,0 +1,16 @@
+{
+  "slug": "lich-dang-hang-ngay",
+  "title": "Lịch đăng bài hằng ngày, hằng tuần cho nhiều kênh",
+  "summary": "Skill giúp AI biến một danh sách link, ý tưởng hay video đã làm xong thành kế hoạch sản xuất theo lô và lịch đăng cho TikTok, YouTube, Facebook, Instagram, Threads. Giờ đăng xếp vào các mốc cao điểm (~12h, ~18h, ~20–22h giờ Việt Nam), phút lệch ngẫu nhiên tránh giờ tròn, chỉ một bài đăng ngay, bài có hạn chót lên trước, xen kẽ loại bài. Script soát trần bài mỗi 24 giờ, hạn mức tháng của công cụ đăng, bài trùng bài cũ, rồi xuất bảng lịch, JSON có giờ VN và UTC để hẹn giờ qua API, và file .ics. Không tự đăng bài. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "lich-dang",
+    "content-calendar",
+    "mang-xa-hoi",
+    "tiktok",
+    "quy-trinh",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "dang-da-kenh-postdakenh",
+  "title": "Đăng, hẹn giờ đa kênh qua PostĐaKênh, kiểm lỗi trước khi đăng",
+  "summary": "Skill giúp AI đăng ngay hoặc hẹn giờ một video, ảnh, bài chữ lên TikTok, YouTube, Facebook, Instagram, Threads và nhiều kênh khác qua API của PostĐaKênh. Trước khi đăng, script kiểm bài theo luật từng nền tảng: TikTok và YouTube mặc định không công khai, Reels chỉ nhận video 3 đến 90 giây, TikTok ảnh không nhận PNG, Threads tính 500 byte, giờ hẹn đã qua. Đổi giờ Việt Nam sang UTC, luôn chạy thử và xin xác nhận, sau giờ đăng kiểm từng kênh để đăng bù kênh lỗi. Cần tài khoản PostĐaKênh. Cài: chép thư mục hoặc tải ZIP.",
+  "tags": [
+    "dang-bai",
+    "hen-gio",
+    "mang-xa-hoi",
+    "postdakenh",
+    "video-ngan",
+    "claude-ai"
+  ],
+  "category": "skill",
+  "license": "MIT",
+  "author": "MMOwithAI"
+}

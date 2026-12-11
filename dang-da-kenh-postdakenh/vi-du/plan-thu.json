@@ -1,0 +1,42 @@
+{
+  "bai": [
+    {
+      "ten": "video-dai-co-loi",
+      "mo_ta": "Video 100 giây — thử lỗi Reels và Threads",
+      "loai": "short",
+      "media": ["video-100s.mp4"],
+      "luc": "2026-12-12 20:15",
+      "kenh": [
+        {"nen_tang": "facebook", "channel_id": 101, "options": {"caption": "Bản đầy đủ cho Facebook."}},
+        {"nen_tang": "tiktok", "channel_id": 102, "options": {"title": "Bản TikTok #fyp"}},
+        {"nen_tang": "youtube", "channel_id": 103, "options": {"title": "Tiêu đề YouTube", "description": "Mô tả #Shorts"}},
+        {"nen_tang": "threads", "channel_id": 104, "options": {"text": "Bản Threads ngắn.", "topic_tag": "Mẹo bếp"}}
+      ]
+    },
+    {
+      "ten": "anh-carousel-co-loi",
+      "mo_ta": "Bài ảnh — thử lỗi PNG, giờ đã qua, quá hashtag",
+      "loai": "post",
+      "media": ["anh-1.png", "anh-2.jpg"],
+      "luc": "2026-12-10 12:20",
+      "kenh": [
+        {"nen_tang": "tiktok", "channel_id": 102, "options": {"title": "Ba mẹo giữ rau tươi", "description": "Bản đầy đủ", "privacy_level": "PUBLIC_TO_EVERYONE"}},
+        {"nen_tang": "instagram", "channel_id": 105, "options": {"caption": "Ba mẹo giữ rau tươi lâu. #bep #rau #meobep #nauan #giadinh #suckhoe #monngon"}},
+        {"nen_tang": "threads", "channel_id": 104, "options": {"text": "Ba mẹo giữ rau tươi lâu.", "topic_tag": "Mẹo bếp"}, "first_comments": ["Bạn giữ rau bằng cách nào?"]}
+      ]
+    },
+    {
+      "ten": "video-chuan",
+      "mo_ta": "Video 30 giây đúng luật — 4 kênh",
+      "loai": "short",
+      "media": ["video-30s.mp4"],
+      "luc": "2026-12-12 12:10",
+      "kenh": [
+        {"nen_tang": "facebook", "channel_id": 101, "options": {"caption": "Bản đầy đủ cho Facebook. Bạn đã thử chưa?"}, "first_comments": ["Bạn hay giữ rau trong ngăn nào?"]},
+        {"nen_tang": "tiktok", "channel_id": 102, "options": {"title": "Giữ rau tươi 5 ngày #meobep #fyp", "privacy_level": "PUBLIC_TO_EVERYONE"}},
+        {"nen_tang": "youtube", "channel_id": 103, "options": {"title": "Giữ rau tươi 5 ngày bằng khăn giấy", "description": "Mẹo bếp. #Shorts", "privacy_status": "public"}},
+        {"nen_tang": "threads", "channel_id": 104, "options": {"text": "Giữ rau tươi 5 ngày chỉ bằng khăn giấy và hộp kín. Bạn đã thử chưa?"}}
+      ]
+    }
+  ]
+}
